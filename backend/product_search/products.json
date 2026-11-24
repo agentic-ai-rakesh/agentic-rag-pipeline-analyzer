@@ -1,0 +1,4602 @@
+[
+  {
+    "product_id": "P001",
+    "title": "VoltEdge Wireless Headphones",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Headphones",
+    "price": 109.2,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 173,
+    "bullets": [
+      "Active noise cancelling",
+      "Bluetooth 5.3 connection",
+      "30-hour battery life",
+      "Made by VoltEdge.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "headphones",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P002",
+    "title": "TechNova Wireless Smartwatch",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Smartwatch",
+    "price": 344.93,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 107,
+    "bullets": [
+      "Water resistant to 50 m",
+      "GPS for runs and rides",
+      "7-day battery life",
+      "Made by TechNova.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "smartwatch",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P003",
+    "title": "TechNova Premium Bluetooth Speaker",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Bluetooth Speaker",
+    "price": 240.37,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 23,
+    "bullets": [
+      "Pairs two speakers for stereo",
+      "360-degree sound",
+      "IPX7 waterproof",
+      "Made by TechNova.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "bluetooth speaker",
+      "electronics",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P004",
+    "title": "VoltEdge Compact Wireless Earbuds",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Wireless Earbuds",
+    "price": 273.28,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 141,
+    "bullets": [
+      "Low-latency gaming mode",
+      "Sweat resistant",
+      "Charging case with USB-C",
+      "Made by VoltEdge.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "voltedge",
+      "wireless earbuds"
+    ]
+  },
+  {
+    "product_id": "P005",
+    "title": "TechNova Wireless Power Bank",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Power Bank",
+    "price": 88.89,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 25,
+    "bullets": [
+      "Airline-safe size",
+      "Fast charging 65 W",
+      "Charges a laptop",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "power bank",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P006",
+    "title": "Northline Lightweight Running Shoes",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Running Shoes",
+    "price": 167.82,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 18,
+    "bullets": [
+      "Cushioned midsole",
+      "Non-slip rubber outsole",
+      "Breathable mesh upper",
+      "Made by Northline.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "northline",
+      "running shoes"
+    ]
+  },
+  {
+    "product_id": "P007",
+    "title": "Northline Durable Rain Jacket",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Rain Jacket",
+    "price": 227.0,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 58,
+    "bullets": [
+      "Waterproof and windproof",
+      "Packs into its own pocket",
+      "Adjustable hood",
+      "Made by Northline.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "northline",
+      "rain jacket"
+    ]
+  },
+  {
+    "product_id": "P008",
+    "title": "UrbanFit Lightweight Hoodie",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Hoodie",
+    "price": 109.04,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 36,
+    "bullets": [
+      "Relaxed fit",
+      "Soft cotton fleece",
+      "Machine washable",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "hoodie",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P009",
+    "title": "ThreadCo Everyday Denim Jeans",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Denim Jeans",
+    "price": 73.44,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 35,
+    "bullets": [
+      "Fade resistant",
+      "Stretch denim",
+      "Five-pocket styling",
+      "Made by ThreadCo.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "denim jeans",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P010",
+    "title": "UrbanFit Lightweight Wool Socks",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Wool Socks",
+    "price": 19.54,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 135,
+    "bullets": [
+      "Keeps feet warm and dry",
+      "Pack of 3 pairs",
+      "Merino wool blend",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "urbanfit",
+      "wool socks"
+    ]
+  },
+  {
+    "product_id": "P011",
+    "title": "KitchenCraft Compact Coffee Maker",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Coffee Maker",
+    "price": 138.6,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 1,
+    "bullets": [
+      "Keep-warm plate",
+      "Reusable filter",
+      "Brews 12 cups",
+      "Made by KitchenCraft.",
+      "30-day returns."
+    ],
+    "tags": [
+      "coffee maker",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P012",
+    "title": "HomeEssentials Smart Blender",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Blender",
+    "price": 177.94,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 135,
+    "bullets": [
+      "1000 W motor",
+      "BPA-free jug",
+      "Crushes ice",
+      "Made by HomeEssentials.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "blender",
+      "home & kitchen",
+      "homeessentials"
+    ]
+  },
+  {
+    "product_id": "P013",
+    "title": "HomeEssentials Compact Air Fryer",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Air Fryer",
+    "price": 98.17,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 0,
+    "bullets": [
+      "5-litre basket",
+      "Digital presets",
+      "Cooks with little or no oil",
+      "Made by HomeEssentials.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "air fryer",
+      "home & kitchen",
+      "homeessentials"
+    ]
+  },
+  {
+    "product_id": "P014",
+    "title": "KitchenCraft Stainless Non-Stick Pan",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Non-Stick Pan",
+    "price": 42.83,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 108,
+    "bullets": [
+      "Works on induction",
+      "Oven safe to 200 C",
+      "PFOA-free coating",
+      "Made by KitchenCraft.",
+      "30-day returns."
+    ],
+    "tags": [
+      "home & kitchen",
+      "kitchencraft",
+      "non-stick pan"
+    ]
+  },
+  {
+    "product_id": "P015",
+    "title": "BrewMaster Family-Size Electric Kettle",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Electric Kettle",
+    "price": 42.31,
+    "currency": "USD",
+    "rating": 3.1,
+    "stock": 5,
+    "bullets": [
+      "Auto shut-off",
+      "Temperature control",
+      "Boils 1.7 litres in minutes",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "electric kettle",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P016",
+    "title": "PeakPerformance Ergonomic Yoga Mat",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Yoga Mat",
+    "price": 20.31,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 171,
+    "bullets": [
+      "Easy to clean",
+      "6 mm thick cushioning",
+      "Carry strap included",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "peakperformance",
+      "sports",
+      "yoga mat"
+    ]
+  },
+  {
+    "product_id": "P017",
+    "title": "TrailBlaze Eco-Friendly Dumbbell Set",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Dumbbell Set",
+    "price": 99.03,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 0,
+    "bullets": [
+      "Knurled steel handles",
+      "Anti-roll hex heads",
+      "Storage rack included",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "dumbbell set",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P018",
+    "title": "TrailBlaze Ergonomic Hiking Backpack",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Hiking Backpack",
+    "price": 184.11,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 0,
+    "bullets": [
+      "Rain cover included",
+      "Padded hip belt",
+      "Hydration sleeve",
+      "Made by TrailBlaze.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "hiking backpack",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P019",
+    "title": "IronCore Durable Resistance Bands",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Resistance Bands",
+    "price": 25.51,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 140,
+    "bullets": [
+      "Five resistance levels",
+      "Travel pouch",
+      "Latex-free",
+      "Made by IronCore.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "ironcore",
+      "resistance bands",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P020",
+    "title": "PeakPerformance Durable Cycling Helmet",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Cycling Helmet",
+    "price": 177.67,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 42,
+    "bullets": [
+      "Rear safety light",
+      "Lightweight shell",
+      "Adjustable fit dial",
+      "Made by PeakPerformance.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "cycling helmet",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P021",
+    "title": "PageTurner Deluxe Bestseller Novel",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Bestseller Novel",
+    "price": 12.18,
+    "currency": "USD",
+    "rating": 3.4,
+    "stock": 14,
+    "bullets": [
+      "Award-winning author",
+      "Paperback edition",
+      "Gripping plot",
+      "Made by PageTurner.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "bestseller novel",
+      "books",
+      "pageturner"
+    ]
+  },
+  {
+    "product_id": "P022",
+    "title": "ReadWell Collector's Cookbook",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Cookbook",
+    "price": 43.82,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 47,
+    "bullets": [
+      "Over 100 recipes",
+      "Vegetarian options",
+      "Quick weeknight meals",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "cookbook",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P023",
+    "title": "ReadWell Pocket Python Programming Guide",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Python Programming Guide",
+    "price": 52.87,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 149,
+    "bullets": [
+      "Covers data science basics",
+      "Hands-on projects",
+      "Beginner to advanced",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "python programming guide",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P024",
+    "title": "Inkwell Press Deluxe Travel Guide",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Travel Guide",
+    "price": 27.45,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 80,
+    "bullets": [
+      "Maps and itineraries",
+      "Updated this year",
+      "Budget tips",
+      "Made by Inkwell Press.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "travel guide"
+    ]
+  },
+  {
+    "product_id": "P025",
+    "title": "Inkwell Press Illustrated Children's Picture Book",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Children's Picture Book",
+    "price": 8.52,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 0,
+    "bullets": [
+      "Ages 3 to 6",
+      "Read-aloud story",
+      "Hardcover",
+      "Made by Inkwell Press.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "children's picture book",
+      "inkwell press"
+    ]
+  },
+  {
+    "product_id": "P026",
+    "title": "SoundPeak Pro Headphones",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Headphones",
+    "price": 328.84,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 34,
+    "bullets": [
+      "Bluetooth 5.3 connection",
+      "Active noise cancelling",
+      "Foldable design",
+      "Made by SoundPeak.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "headphones",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P027",
+    "title": "VoltEdge Smart Smartwatch",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Smartwatch",
+    "price": 155.33,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 0,
+    "bullets": [
+      "GPS for runs and rides",
+      "Water resistant to 50 m",
+      "Heart-rate and sleep tracking",
+      "Made by VoltEdge.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "smartwatch",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P028",
+    "title": "VoltEdge Premium Bluetooth Speaker",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Bluetooth Speaker",
+    "price": 198.5,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 67,
+    "bullets": [
+      "IPX7 waterproof",
+      "12-hour playtime",
+      "Pairs two speakers for stereo",
+      "Made by VoltEdge.",
+      "30-day returns."
+    ],
+    "tags": [
+      "bluetooth speaker",
+      "electronics",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P029",
+    "title": "VoltEdge Premium Wireless Earbuds",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Wireless Earbuds",
+    "price": 166.4,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 149,
+    "bullets": [
+      "Charging case with USB-C",
+      "Sweat resistant",
+      "Touch controls",
+      "Made by VoltEdge.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "voltedge",
+      "wireless earbuds"
+    ]
+  },
+  {
+    "product_id": "P030",
+    "title": "SoundPeak Compact Power Bank",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Power Bank",
+    "price": 65.02,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 143,
+    "bullets": [
+      "Airline-safe size",
+      "Charges a laptop",
+      "20000 mAh capacity",
+      "Made by SoundPeak.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "power bank",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P031",
+    "title": "UrbanFit Lightweight Running Shoes",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Running Shoes",
+    "price": 181.92,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 171,
+    "bullets": [
+      "Cushioned midsole",
+      "Lightweight for long runs",
+      "Breathable mesh upper",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "running shoes",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P032",
+    "title": "UrbanFit Durable Rain Jacket",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Rain Jacket",
+    "price": 221.48,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 78,
+    "bullets": [
+      "Packs into its own pocket",
+      "Waterproof and windproof",
+      "Adjustable hood",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "rain jacket",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P033",
+    "title": "UrbanFit Durable Hoodie",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Hoodie",
+    "price": 58.36,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 173,
+    "bullets": [
+      "Relaxed fit",
+      "Soft cotton fleece",
+      "Machine washable",
+      "Made by UrbanFit.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hoodie",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P034",
+    "title": "UrbanFit Everyday Denim Jeans",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Denim Jeans",
+    "price": 71.48,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 111,
+    "bullets": [
+      "Stretch denim",
+      "Slim fit",
+      "Fade resistant",
+      "Made by UrbanFit.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "denim jeans",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P035",
+    "title": "UrbanFit Durable Wool Socks",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Wool Socks",
+    "price": 20.78,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 0,
+    "bullets": [
+      "Keeps feet warm and dry",
+      "Pack of 3 pairs",
+      "Merino wool blend",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "urbanfit",
+      "wool socks"
+    ]
+  },
+  {
+    "product_id": "P036",
+    "title": "BrewMaster Premium Coffee Maker",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Coffee Maker",
+    "price": 178.89,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 32,
+    "bullets": [
+      "Programmable timer",
+      "Reusable filter",
+      "Keep-warm plate",
+      "Made by BrewMaster.",
+      "30-day returns."
+    ],
+    "tags": [
+      "brewmaster",
+      "coffee maker",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P037",
+    "title": "KitchenCraft Stainless Blender",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Blender",
+    "price": 111.03,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 0,
+    "bullets": [
+      "BPA-free jug",
+      "Crushes ice",
+      "Six speed settings",
+      "Made by KitchenCraft.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "blender",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P038",
+    "title": "KitchenCraft Stainless Air Fryer",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Air Fryer",
+    "price": 106.76,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 158,
+    "bullets": [
+      "Digital presets",
+      "5-litre basket",
+      "Dishwasher-safe parts",
+      "Made by KitchenCraft.",
+      "30-day returns."
+    ],
+    "tags": [
+      "air fryer",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P039",
+    "title": "BrewMaster Stainless Non-Stick Pan",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Non-Stick Pan",
+    "price": 40.71,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 196,
+    "bullets": [
+      "PFOA-free coating",
+      "Works on induction",
+      "Oven safe to 200 C",
+      "Made by BrewMaster.",
+      "30-day returns."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "non-stick pan"
+    ]
+  },
+  {
+    "product_id": "P040",
+    "title": "KitchenCraft Stainless Electric Kettle",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Electric Kettle",
+    "price": 33.28,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 192,
+    "bullets": [
+      "Boils 1.7 litres in minutes",
+      "Auto shut-off",
+      "Stainless steel body",
+      "Made by KitchenCraft.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electric kettle",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P041",
+    "title": "TrailBlaze Eco-Friendly Yoga Mat",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Yoga Mat",
+    "price": 49.23,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 0,
+    "bullets": [
+      "Carry strap included",
+      "Non-slip surface",
+      "Easy to clean",
+      "Made by TrailBlaze.",
+      "30-day returns."
+    ],
+    "tags": [
+      "sports",
+      "trailblaze",
+      "yoga mat"
+    ]
+  },
+  {
+    "product_id": "P042",
+    "title": "IronCore Durable Dumbbell Set",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Dumbbell Set",
+    "price": 300.36,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 199,
+    "bullets": [
+      "Storage rack included",
+      "Knurled steel handles",
+      "Adjustable weights",
+      "Made by IronCore.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "dumbbell set",
+      "ironcore",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P043",
+    "title": "IronCore Ergonomic Hiking Backpack",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Hiking Backpack",
+    "price": 97.55,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 35,
+    "bullets": [
+      "Rain cover included",
+      "35-litre capacity",
+      "Hydration sleeve",
+      "Made by IronCore.",
+      "30-day returns."
+    ],
+    "tags": [
+      "hiking backpack",
+      "ironcore",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P044",
+    "title": "PeakPerformance Durable Resistance Bands",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Resistance Bands",
+    "price": 28.99,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 52,
+    "bullets": [
+      "Travel pouch",
+      "Door anchor included",
+      "Five resistance levels",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "peakperformance",
+      "resistance bands",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P045",
+    "title": "IronCore Pro Cycling Helmet",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Cycling Helmet",
+    "price": 175.82,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 107,
+    "bullets": [
+      "Adjustable fit dial",
+      "Rear safety light",
+      "Lightweight shell",
+      "Made by IronCore.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "cycling helmet",
+      "ironcore",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P046",
+    "title": "PageTurner Pocket Bestseller Novel",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Bestseller Novel",
+    "price": 23.93,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 32,
+    "bullets": [
+      "Award-winning author",
+      "Gripping plot",
+      "Book club favourite",
+      "Made by PageTurner.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "bestseller novel",
+      "books",
+      "pageturner"
+    ]
+  },
+  {
+    "product_id": "P047",
+    "title": "Inkwell Press Pocket Cookbook",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Cookbook",
+    "price": 22.8,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 116,
+    "bullets": [
+      "Vegetarian options",
+      "Step-by-step photos",
+      "Quick weeknight meals",
+      "Made by Inkwell Press.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "cookbook",
+      "inkwell press"
+    ]
+  },
+  {
+    "product_id": "P048",
+    "title": "PageTurner Deluxe Python Programming Guide",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Python Programming Guide",
+    "price": 70.0,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 166,
+    "bullets": [
+      "Beginner to advanced",
+      "Covers data science basics",
+      "Code examples online",
+      "Made by PageTurner.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "pageturner",
+      "python programming guide"
+    ]
+  },
+  {
+    "product_id": "P049",
+    "title": "ReadWell Bestselling Travel Guide",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Travel Guide",
+    "price": 14.9,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 144,
+    "bullets": [
+      "Budget tips",
+      "Updated this year",
+      "Local food recommendations",
+      "Made by ReadWell.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "readwell",
+      "travel guide"
+    ]
+  },
+  {
+    "product_id": "P050",
+    "title": "ReadWell Collector's Children's Picture Book",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Children's Picture Book",
+    "price": 17.0,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 147,
+    "bullets": [
+      "Read-aloud story",
+      "Ages 3 to 6",
+      "Colourful illustrations",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "children's picture book",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P051",
+    "title": "VoltEdge Smart Headphones",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Headphones",
+    "price": 286.83,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 10,
+    "bullets": [
+      "Bluetooth 5.3 connection",
+      "Foldable design",
+      "30-hour battery life",
+      "Made by VoltEdge.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "headphones",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P052",
+    "title": "SoundPeak Wireless Smartwatch",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Smartwatch",
+    "price": 119.05,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 162,
+    "bullets": [
+      "GPS for runs and rides",
+      "7-day battery life",
+      "Heart-rate and sleep tracking",
+      "Made by SoundPeak.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "smartwatch",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P053",
+    "title": "TechNova Pro Bluetooth Speaker",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Bluetooth Speaker",
+    "price": 123.0,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 68,
+    "bullets": [
+      "12-hour playtime",
+      "360-degree sound",
+      "Pairs two speakers for stereo",
+      "Made by TechNova.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "bluetooth speaker",
+      "electronics",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P054",
+    "title": "SoundPeak Smart Wireless Earbuds",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Wireless Earbuds",
+    "price": 37.17,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 46,
+    "bullets": [
+      "Sweat resistant",
+      "Touch controls",
+      "Charging case with USB-C",
+      "Made by SoundPeak.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "soundpeak",
+      "wireless earbuds"
+    ]
+  },
+  {
+    "product_id": "P055",
+    "title": "SoundPeak Pro Power Bank",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Power Bank",
+    "price": 21.42,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 125,
+    "bullets": [
+      "Fast charging 65 W",
+      "Charges a laptop",
+      "Airline-safe size",
+      "Made by SoundPeak.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "power bank",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P056",
+    "title": "ThreadCo Durable Running Shoes",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Running Shoes",
+    "price": 83.78,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 78,
+    "bullets": [
+      "Non-slip rubber outsole",
+      "Cushioned midsole",
+      "Lightweight for long runs",
+      "Made by ThreadCo.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "running shoes",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P057",
+    "title": "ThreadCo Everyday Rain Jacket",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Rain Jacket",
+    "price": 114.39,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 0,
+    "bullets": [
+      "Packs into its own pocket",
+      "Taped seams",
+      "Waterproof and windproof",
+      "Made by ThreadCo.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "rain jacket",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P058",
+    "title": "ThreadCo Lightweight Hoodie",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Hoodie",
+    "price": 93.84,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 134,
+    "bullets": [
+      "Relaxed fit",
+      "Soft cotton fleece",
+      "Machine washable",
+      "Made by ThreadCo.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hoodie",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P059",
+    "title": "UrbanFit Eco-Friendly Denim Jeans",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Denim Jeans",
+    "price": 62.92,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 141,
+    "bullets": [
+      "Five-pocket styling",
+      "Fade resistant",
+      "Stretch denim",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "denim jeans",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P060",
+    "title": "Northline Classic Wool Socks",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Wool Socks",
+    "price": 21.97,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 13,
+    "bullets": [
+      "Keeps feet warm and dry",
+      "Cushioned sole",
+      "Merino wool blend",
+      "Made by Northline.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "northline",
+      "wool socks"
+    ]
+  },
+  {
+    "product_id": "P061",
+    "title": "BrewMaster Family-Size Coffee Maker",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Coffee Maker",
+    "price": 85.2,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 77,
+    "bullets": [
+      "Brews 12 cups",
+      "Reusable filter",
+      "Keep-warm plate",
+      "Made by BrewMaster.",
+      "30-day returns."
+    ],
+    "tags": [
+      "brewmaster",
+      "coffee maker",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P062",
+    "title": "BrewMaster Premium Blender",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Blender",
+    "price": 275.75,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 150,
+    "bullets": [
+      "Six speed settings",
+      "Crushes ice",
+      "1000 W motor",
+      "Made by BrewMaster.",
+      "30-day returns."
+    ],
+    "tags": [
+      "blender",
+      "brewmaster",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P063",
+    "title": "KitchenCraft Compact Air Fryer",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Air Fryer",
+    "price": 182.09,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 44,
+    "bullets": [
+      "5-litre basket",
+      "Dishwasher-safe parts",
+      "Digital presets",
+      "Made by KitchenCraft.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "air fryer",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P064",
+    "title": "BrewMaster Premium Non-Stick Pan",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Non-Stick Pan",
+    "price": 45.25,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 0,
+    "bullets": [
+      "PFOA-free coating",
+      "Oven safe to 200 C",
+      "Cool-touch handle",
+      "Made by BrewMaster.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "non-stick pan"
+    ]
+  },
+  {
+    "product_id": "P065",
+    "title": "KitchenCraft Premium Electric Kettle",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Electric Kettle",
+    "price": 78.29,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 36,
+    "bullets": [
+      "Boils 1.7 litres in minutes",
+      "Stainless steel body",
+      "Temperature control",
+      "Made by KitchenCraft.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electric kettle",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P066",
+    "title": "TrailBlaze Lightweight Yoga Mat",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Yoga Mat",
+    "price": 66.65,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 69,
+    "bullets": [
+      "Easy to clean",
+      "Non-slip surface",
+      "6 mm thick cushioning",
+      "Made by TrailBlaze.",
+      "30-day returns."
+    ],
+    "tags": [
+      "sports",
+      "trailblaze",
+      "yoga mat"
+    ]
+  },
+  {
+    "product_id": "P067",
+    "title": "PeakPerformance Pro Dumbbell Set",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Dumbbell Set",
+    "price": 68.31,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 147,
+    "bullets": [
+      "Adjustable weights",
+      "Knurled steel handles",
+      "Anti-roll hex heads",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "dumbbell set",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P068",
+    "title": "PeakPerformance Durable Hiking Backpack",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Hiking Backpack",
+    "price": 72.67,
+    "currency": "USD",
+    "rating": 4.2,
+    "stock": 162,
+    "bullets": [
+      "Hydration sleeve",
+      "35-litre capacity",
+      "Rain cover included",
+      "Made by PeakPerformance.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "hiking backpack",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P069",
+    "title": "IronCore Lightweight Resistance Bands",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Resistance Bands",
+    "price": 21.54,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 73,
+    "bullets": [
+      "Travel pouch",
+      "Latex-free",
+      "Five resistance levels",
+      "Made by IronCore.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "ironcore",
+      "resistance bands",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P070",
+    "title": "PeakPerformance Lightweight Cycling Helmet",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Cycling Helmet",
+    "price": 177.71,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 0,
+    "bullets": [
+      "Rear safety light",
+      "Adjustable fit dial",
+      "Lightweight shell",
+      "Made by PeakPerformance.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "cycling helmet",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P071",
+    "title": "Inkwell Press Deluxe Bestseller Novel",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Bestseller Novel",
+    "price": 12.48,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 73,
+    "bullets": [
+      "Book club favourite",
+      "Paperback edition",
+      "Gripping plot",
+      "Made by Inkwell Press.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "bestseller novel",
+      "books",
+      "inkwell press"
+    ]
+  },
+  {
+    "product_id": "P072",
+    "title": "ReadWell Bestselling Cookbook",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Cookbook",
+    "price": 31.53,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 0,
+    "bullets": [
+      "Step-by-step photos",
+      "Over 100 recipes",
+      "Quick weeknight meals",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "cookbook",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P073",
+    "title": "Inkwell Press Bestselling Python Programming Guide",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Python Programming Guide",
+    "price": 43.7,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 0,
+    "bullets": [
+      "Hands-on projects",
+      "Code examples online",
+      "Beginner to advanced",
+      "Made by Inkwell Press.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "python programming guide"
+    ]
+  },
+  {
+    "product_id": "P074",
+    "title": "ReadWell Collector's Travel Guide",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Travel Guide",
+    "price": 19.82,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 68,
+    "bullets": [
+      "Maps and itineraries",
+      "Budget tips",
+      "Local food recommendations",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "readwell",
+      "travel guide"
+    ]
+  },
+  {
+    "product_id": "P075",
+    "title": "Inkwell Press Pocket Children's Picture Book",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Children's Picture Book",
+    "price": 12.32,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 96,
+    "bullets": [
+      "Read-aloud story",
+      "Ages 3 to 6",
+      "Colourful illustrations",
+      "Made by Inkwell Press.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "children's picture book",
+      "inkwell press"
+    ]
+  },
+  {
+    "product_id": "P076",
+    "title": "TechNova Pro Headphones",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Headphones",
+    "price": 138.63,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 97,
+    "bullets": [
+      "Foldable design",
+      "Bluetooth 5.3 connection",
+      "Active noise cancelling",
+      "Made by TechNova.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "headphones",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P077",
+    "title": "TechNova Smart Smartwatch",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Smartwatch",
+    "price": 274.6,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 0,
+    "bullets": [
+      "Water resistant to 50 m",
+      "GPS for runs and rides",
+      "Heart-rate and sleep tracking",
+      "Made by TechNova.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "smartwatch",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P078",
+    "title": "SoundPeak Compact Bluetooth Speaker",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Bluetooth Speaker",
+    "price": 216.65,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 0,
+    "bullets": [
+      "Pairs two speakers for stereo",
+      "IPX7 waterproof",
+      "12-hour playtime",
+      "Made by SoundPeak.",
+      "30-day returns."
+    ],
+    "tags": [
+      "bluetooth speaker",
+      "electronics",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P079",
+    "title": "TechNova Pro Wireless Earbuds",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Wireless Earbuds",
+    "price": 216.69,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 25,
+    "bullets": [
+      "Touch controls",
+      "Charging case with USB-C",
+      "Sweat resistant",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "technova",
+      "wireless earbuds"
+    ]
+  },
+  {
+    "product_id": "P080",
+    "title": "SoundPeak Wireless Power Bank",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Power Bank",
+    "price": 41.88,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 0,
+    "bullets": [
+      "Airline-safe size",
+      "Charges a laptop",
+      "20000 mAh capacity",
+      "Made by SoundPeak.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "power bank",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P081",
+    "title": "UrbanFit Classic Running Shoes",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Running Shoes",
+    "price": 204.75,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 0,
+    "bullets": [
+      "Non-slip rubber outsole",
+      "Cushioned midsole",
+      "Lightweight for long runs",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "running shoes",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P082",
+    "title": "UrbanFit Eco-Friendly Rain Jacket",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Rain Jacket",
+    "price": 142.76,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 150,
+    "bullets": [
+      "Adjustable hood",
+      "Taped seams",
+      "Packs into its own pocket",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "rain jacket",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P083",
+    "title": "Northline Durable Hoodie",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Hoodie",
+    "price": 35.13,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 91,
+    "bullets": [
+      "Relaxed fit",
+      "Machine washable",
+      "Kangaroo pocket",
+      "Made by Northline.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hoodie",
+      "northline"
+    ]
+  },
+  {
+    "product_id": "P084",
+    "title": "ThreadCo Durable Denim Jeans",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Denim Jeans",
+    "price": 129.94,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 0,
+    "bullets": [
+      "Slim fit",
+      "Five-pocket styling",
+      "Fade resistant",
+      "Made by ThreadCo.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "denim jeans",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P085",
+    "title": "ThreadCo Lightweight Wool Socks",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Wool Socks",
+    "price": 32.59,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 79,
+    "bullets": [
+      "Pack of 3 pairs",
+      "Merino wool blend",
+      "Cushioned sole",
+      "Made by ThreadCo.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "threadco",
+      "wool socks"
+    ]
+  },
+  {
+    "product_id": "P086",
+    "title": "HomeEssentials Compact Coffee Maker",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Coffee Maker",
+    "price": 104.29,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 93,
+    "bullets": [
+      "Keep-warm plate",
+      "Brews 12 cups",
+      "Programmable timer",
+      "Made by HomeEssentials.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "coffee maker",
+      "home & kitchen",
+      "homeessentials"
+    ]
+  },
+  {
+    "product_id": "P087",
+    "title": "BrewMaster Smart Blender",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Blender",
+    "price": 234.85,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 0,
+    "bullets": [
+      "Six speed settings",
+      "BPA-free jug",
+      "Crushes ice",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "blender",
+      "brewmaster",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P088",
+    "title": "BrewMaster Compact Air Fryer",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Air Fryer",
+    "price": 123.72,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 67,
+    "bullets": [
+      "Dishwasher-safe parts",
+      "Digital presets",
+      "Cooks with little or no oil",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "air fryer",
+      "brewmaster",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P089",
+    "title": "KitchenCraft Family-Size Non-Stick Pan",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Non-Stick Pan",
+    "price": 83.0,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 118,
+    "bullets": [
+      "Oven safe to 200 C",
+      "Cool-touch handle",
+      "Works on induction",
+      "Made by KitchenCraft.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "home & kitchen",
+      "kitchencraft",
+      "non-stick pan"
+    ]
+  },
+  {
+    "product_id": "P090",
+    "title": "HomeEssentials Compact Electric Kettle",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Electric Kettle",
+    "price": 28.75,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 34,
+    "bullets": [
+      "Stainless steel body",
+      "Auto shut-off",
+      "Temperature control",
+      "Made by HomeEssentials.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electric kettle",
+      "home & kitchen",
+      "homeessentials"
+    ]
+  },
+  {
+    "product_id": "P091",
+    "title": "TrailBlaze Pro Yoga Mat",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Yoga Mat",
+    "price": 64.12,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 157,
+    "bullets": [
+      "Easy to clean",
+      "Non-slip surface",
+      "6 mm thick cushioning",
+      "Made by TrailBlaze.",
+      "30-day returns."
+    ],
+    "tags": [
+      "sports",
+      "trailblaze",
+      "yoga mat"
+    ]
+  },
+  {
+    "product_id": "P092",
+    "title": "IronCore Pro Dumbbell Set",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Dumbbell Set",
+    "price": 70.8,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 139,
+    "bullets": [
+      "Knurled steel handles",
+      "Adjustable weights",
+      "Anti-roll hex heads",
+      "Made by IronCore.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "dumbbell set",
+      "ironcore",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P093",
+    "title": "PeakPerformance Ergonomic Hiking Backpack",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Hiking Backpack",
+    "price": 49.1,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 32,
+    "bullets": [
+      "Rain cover included",
+      "35-litre capacity",
+      "Padded hip belt",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "hiking backpack",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P094",
+    "title": "PeakPerformance Lightweight Resistance Bands",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Resistance Bands",
+    "price": 40.04,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 33,
+    "bullets": [
+      "Latex-free",
+      "Five resistance levels",
+      "Travel pouch",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "peakperformance",
+      "resistance bands",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P095",
+    "title": "PeakPerformance Ergonomic Cycling Helmet",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Cycling Helmet",
+    "price": 37.6,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 32,
+    "bullets": [
+      "Rear safety light",
+      "Ventilation channels",
+      "Lightweight shell",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "cycling helmet",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P096",
+    "title": "ReadWell Pocket Bestseller Novel",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Bestseller Novel",
+    "price": 19.08,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 11,
+    "bullets": [
+      "Paperback edition",
+      "Gripping plot",
+      "Award-winning author",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "bestseller novel",
+      "books",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P097",
+    "title": "PageTurner Pocket Cookbook",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Cookbook",
+    "price": 36.37,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 20,
+    "bullets": [
+      "Vegetarian options",
+      "Quick weeknight meals",
+      "Over 100 recipes",
+      "Made by PageTurner.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "cookbook",
+      "pageturner"
+    ]
+  },
+  {
+    "product_id": "P098",
+    "title": "ReadWell Deluxe Python Programming Guide",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Python Programming Guide",
+    "price": 47.75,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 179,
+    "bullets": [
+      "Beginner to advanced",
+      "Covers data science basics",
+      "Code examples online",
+      "Made by ReadWell.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "python programming guide",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P099",
+    "title": "PageTurner Bestselling Travel Guide",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Travel Guide",
+    "price": 21.57,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 0,
+    "bullets": [
+      "Local food recommendations",
+      "Updated this year",
+      "Budget tips",
+      "Made by PageTurner.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "pageturner",
+      "travel guide"
+    ]
+  },
+  {
+    "product_id": "P100",
+    "title": "ReadWell Pocket Children's Picture Book",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Children's Picture Book",
+    "price": 14.21,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 95,
+    "bullets": [
+      "Ages 3 to 6",
+      "Hardcover",
+      "Colourful illustrations",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "children's picture book",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P101",
+    "title": "SoundPeak Premium Wireless Mouse",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Wireless Mouse",
+    "price": 55.97,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 111,
+    "bullets": [
+      "Silent clicks",
+      "Ergonomic shape",
+      "Works on glass",
+      "Made by SoundPeak.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "soundpeak",
+      "wireless mouse"
+    ]
+  },
+  {
+    "product_id": "P102",
+    "title": "VoltEdge Smart Wireless Mouse",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Wireless Mouse",
+    "price": 74.58,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 229,
+    "bullets": [
+      "Works on glass",
+      "Ergonomic shape",
+      "Up to 12 months battery",
+      "Made by VoltEdge.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "voltedge",
+      "wireless mouse"
+    ]
+  },
+  {
+    "product_id": "P103",
+    "title": "SoundPeak Smart Wireless Mouse",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Wireless Mouse",
+    "price": 32.35,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 107,
+    "bullets": [
+      "Works on glass",
+      "Up to 12 months battery",
+      "Ergonomic shape",
+      "Made by SoundPeak.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "soundpeak",
+      "wireless mouse"
+    ]
+  },
+  {
+    "product_id": "P104",
+    "title": "TechNova Pro Wireless Mouse",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Wireless Mouse",
+    "price": 76.03,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 236,
+    "bullets": [
+      "Ergonomic shape",
+      "Silent clicks",
+      "Works on glass",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "technova",
+      "wireless mouse"
+    ]
+  },
+  {
+    "product_id": "P105",
+    "title": "SoundPeak Smart Mechanical Keyboard",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Mechanical Keyboard",
+    "price": 140.56,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 137,
+    "bullets": [
+      "Aluminium frame",
+      "RGB backlight",
+      "USB-C and Bluetooth",
+      "Made by SoundPeak.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "mechanical keyboard",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P106",
+    "title": "SoundPeak Pro Mechanical Keyboard",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Mechanical Keyboard",
+    "price": 148.98,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 151,
+    "bullets": [
+      "Aluminium frame",
+      "USB-C and Bluetooth",
+      "Hot-swappable switches",
+      "Made by SoundPeak.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "mechanical keyboard",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P107",
+    "title": "VoltEdge Premium Mechanical Keyboard",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Mechanical Keyboard",
+    "price": 112.29,
+    "currency": "USD",
+    "rating": 3.0,
+    "stock": 76,
+    "bullets": [
+      "RGB backlight",
+      "Hot-swappable switches",
+      "Aluminium frame",
+      "Made by VoltEdge.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "mechanical keyboard",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P108",
+    "title": "SoundPeak Compact Mechanical Keyboard",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Mechanical Keyboard",
+    "price": 88.14,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 243,
+    "bullets": [
+      "RGB backlight",
+      "USB-C and Bluetooth",
+      "Hot-swappable switches",
+      "Made by SoundPeak.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "mechanical keyboard",
+      "soundpeak"
+    ]
+  },
+  {
+    "product_id": "P109",
+    "title": "TechNova Compact Webcam",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Webcam",
+    "price": 78.17,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 183,
+    "bullets": [
+      "1080p at 60 fps",
+      "Built-in privacy shutter",
+      "Auto light correction",
+      "Made by TechNova.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "technova",
+      "webcam"
+    ]
+  },
+  {
+    "product_id": "P110",
+    "title": "SoundPeak Compact Webcam",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Webcam",
+    "price": 119.66,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 49,
+    "bullets": [
+      "Built-in privacy shutter",
+      "Auto light correction",
+      "1080p at 60 fps",
+      "Made by SoundPeak.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "soundpeak",
+      "webcam"
+    ]
+  },
+  {
+    "product_id": "P111",
+    "title": "SoundPeak Pro Webcam",
+    "brand": "SoundPeak",
+    "category": "Electronics",
+    "item_type": "Webcam",
+    "price": 39.68,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 113,
+    "bullets": [
+      "Built-in privacy shutter",
+      "1080p at 60 fps",
+      "Auto light correction",
+      "Made by SoundPeak.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "soundpeak",
+      "webcam"
+    ]
+  },
+  {
+    "product_id": "P112",
+    "title": "TechNova Smart Webcam",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Webcam",
+    "price": 109.31,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 89,
+    "bullets": [
+      "Built-in privacy shutter",
+      "1080p at 60 fps",
+      "Dual noise-cancelling mics",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "technova",
+      "webcam"
+    ]
+  },
+  {
+    "product_id": "P113",
+    "title": "VoltEdge Smart Portable SSD",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Portable SSD",
+    "price": 239.12,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 225,
+    "bullets": [
+      "Drop resistant",
+      "Works with phones and laptops",
+      "Up to 1050 MB/s",
+      "Made by VoltEdge.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "portable ssd",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P114",
+    "title": "TechNova Compact Portable SSD",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Portable SSD",
+    "price": 102.58,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 87,
+    "bullets": [
+      "Up to 1050 MB/s",
+      "Drop resistant",
+      "1 TB storage",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "portable ssd",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P115",
+    "title": "VoltEdge Compact Portable SSD",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Portable SSD",
+    "price": 71.96,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 191,
+    "bullets": [
+      "Works with phones and laptops",
+      "Drop resistant",
+      "Up to 1050 MB/s",
+      "Made by VoltEdge.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "portable ssd",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P116",
+    "title": "TechNova Smart Portable SSD",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Portable SSD",
+    "price": 81.23,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 72,
+    "bullets": [
+      "Works with phones and laptops",
+      "Up to 1050 MB/s",
+      "Drop resistant",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "portable ssd",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P117",
+    "title": "VoltEdge Premium Laptop Bag",
+    "brand": "VoltEdge",
+    "category": "Electronics",
+    "item_type": "Laptop Bag",
+    "price": 58.03,
+    "currency": "USD",
+    "rating": 3.1,
+    "stock": 30,
+    "bullets": [
+      "Fits 15.6-inch laptops",
+      "Water-resistant fabric",
+      "Padded laptop sleeve",
+      "Made by VoltEdge.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "laptop bag",
+      "voltedge"
+    ]
+  },
+  {
+    "product_id": "P118",
+    "title": "TechNova Premium Laptop Bag",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Laptop Bag",
+    "price": 64.47,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 84,
+    "bullets": [
+      "Padded laptop sleeve",
+      "Water-resistant fabric",
+      "Luggage strap",
+      "Made by TechNova.",
+      "30-day returns."
+    ],
+    "tags": [
+      "electronics",
+      "laptop bag",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P119",
+    "title": "TechNova Wireless Laptop Bag",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Laptop Bag",
+    "price": 114.8,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 168,
+    "bullets": [
+      "Luggage strap",
+      "Padded laptop sleeve",
+      "Fits 15.6-inch laptops",
+      "Made by TechNova.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "laptop bag",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P120",
+    "title": "TechNova Smart Laptop Bag",
+    "brand": "TechNova",
+    "category": "Electronics",
+    "item_type": "Laptop Bag",
+    "price": 113.27,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 22,
+    "bullets": [
+      "Fits 15.6-inch laptops",
+      "Luggage strap",
+      "Padded laptop sleeve",
+      "Made by TechNova.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "electronics",
+      "laptop bag",
+      "technova"
+    ]
+  },
+  {
+    "product_id": "P121",
+    "title": "Northline Classic Winter Jacket",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Winter Jacket",
+    "price": 104.78,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 209,
+    "bullets": [
+      "Insulated down fill",
+      "Detachable hood",
+      "Water-repellent shell",
+      "Made by Northline.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "northline",
+      "winter jacket"
+    ]
+  },
+  {
+    "product_id": "P122",
+    "title": "UrbanFit Classic Winter Jacket",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Winter Jacket",
+    "price": 195.9,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 168,
+    "bullets": [
+      "Detachable hood",
+      "Water-repellent shell",
+      "Insulated down fill",
+      "Made by UrbanFit.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "urbanfit",
+      "winter jacket"
+    ]
+  },
+  {
+    "product_id": "P123",
+    "title": "UrbanFit Lightweight Winter Jacket",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Winter Jacket",
+    "price": 195.11,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 23,
+    "bullets": [
+      "Detachable hood",
+      "Insulated down fill",
+      "Water-repellent shell",
+      "Made by UrbanFit.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "urbanfit",
+      "winter jacket"
+    ]
+  },
+  {
+    "product_id": "P124",
+    "title": "ThreadCo Durable Winter Jacket",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Winter Jacket",
+    "price": 170.3,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 175,
+    "bullets": [
+      "Rated to -20 C",
+      "Water-repellent shell",
+      "Detachable hood",
+      "Made by ThreadCo.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "threadco",
+      "winter jacket"
+    ]
+  },
+  {
+    "product_id": "P125",
+    "title": "ThreadCo Durable Cotton T-Shirt",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Cotton T-Shirt",
+    "price": 42.9,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 21,
+    "bullets": [
+      "Pre-shrunk",
+      "100% organic cotton",
+      "Available in 8 colours",
+      "Made by ThreadCo.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "cotton t-shirt",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P126",
+    "title": "UrbanFit Classic Cotton T-Shirt",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Cotton T-Shirt",
+    "price": 18.7,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 61,
+    "bullets": [
+      "Pre-shrunk",
+      "Available in 8 colours",
+      "Crew neck",
+      "Made by UrbanFit.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "cotton t-shirt",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P127",
+    "title": "Northline Classic Cotton T-Shirt",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Cotton T-Shirt",
+    "price": 36.52,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 167,
+    "bullets": [
+      "Pre-shrunk",
+      "Available in 8 colours",
+      "100% organic cotton",
+      "Made by Northline.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "cotton t-shirt",
+      "northline"
+    ]
+  },
+  {
+    "product_id": "P128",
+    "title": "UrbanFit Lightweight Cotton T-Shirt",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Cotton T-Shirt",
+    "price": 13.34,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 26,
+    "bullets": [
+      "100% organic cotton",
+      "Pre-shrunk",
+      "Crew neck",
+      "Made by UrbanFit.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "cotton t-shirt",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P129",
+    "title": "ThreadCo Durable Yoga Leggings",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Yoga Leggings",
+    "price": 74.47,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 186,
+    "bullets": [
+      "High waist",
+      "Four-way stretch",
+      "Hidden pocket",
+      "Made by ThreadCo.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "threadco",
+      "yoga leggings"
+    ]
+  },
+  {
+    "product_id": "P130",
+    "title": "ThreadCo Eco-Friendly Yoga Leggings",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Yoga Leggings",
+    "price": 70.28,
+    "currency": "USD",
+    "rating": 3.1,
+    "stock": 183,
+    "bullets": [
+      "High waist",
+      "Squat-proof fabric",
+      "Hidden pocket",
+      "Made by ThreadCo.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "threadco",
+      "yoga leggings"
+    ]
+  },
+  {
+    "product_id": "P131",
+    "title": "Northline Durable Yoga Leggings",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Yoga Leggings",
+    "price": 64.82,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 61,
+    "bullets": [
+      "High waist",
+      "Squat-proof fabric",
+      "Four-way stretch",
+      "Made by Northline.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "northline",
+      "yoga leggings"
+    ]
+  },
+  {
+    "product_id": "P132",
+    "title": "UrbanFit Durable Yoga Leggings",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Yoga Leggings",
+    "price": 48.76,
+    "currency": "USD",
+    "rating": 3.4,
+    "stock": 182,
+    "bullets": [
+      "Four-way stretch",
+      "Squat-proof fabric",
+      "Hidden pocket",
+      "Made by UrbanFit.",
+      "30-day returns."
+    ],
+    "tags": [
+      "clothing",
+      "urbanfit",
+      "yoga leggings"
+    ]
+  },
+  {
+    "product_id": "P133",
+    "title": "Northline Durable Baseball Cap",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Baseball Cap",
+    "price": 17.16,
+    "currency": "USD",
+    "rating": 3.4,
+    "stock": 241,
+    "bullets": [
+      "Embroidered logo",
+      "Curved brim",
+      "Adjustable strap",
+      "Made by Northline.",
+      "30-day returns."
+    ],
+    "tags": [
+      "baseball cap",
+      "clothing",
+      "northline"
+    ]
+  },
+  {
+    "product_id": "P134",
+    "title": "Northline Eco-Friendly Baseball Cap",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Baseball Cap",
+    "price": 34.62,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 239,
+    "bullets": [
+      "Adjustable strap",
+      "Embroidered logo",
+      "Breathable cotton twill",
+      "Made by Northline.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "baseball cap",
+      "clothing",
+      "northline"
+    ]
+  },
+  {
+    "product_id": "P135",
+    "title": "UrbanFit Eco-Friendly Baseball Cap",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Baseball Cap",
+    "price": 36.64,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 180,
+    "bullets": [
+      "Breathable cotton twill",
+      "Embroidered logo",
+      "Curved brim",
+      "Made by UrbanFit.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "baseball cap",
+      "clothing",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P136",
+    "title": "UrbanFit Everyday Baseball Cap",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Baseball Cap",
+    "price": 36.03,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 115,
+    "bullets": [
+      "Breathable cotton twill",
+      "Embroidered logo",
+      "Curved brim",
+      "Made by UrbanFit.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "baseball cap",
+      "clothing",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P137",
+    "title": "UrbanFit Classic Hiking Boots",
+    "brand": "UrbanFit",
+    "category": "Clothing",
+    "item_type": "Hiking Boots",
+    "price": 219.14,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 59,
+    "bullets": [
+      "Ankle support",
+      "Vibram outsole",
+      "Breathable lining",
+      "Made by UrbanFit.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hiking boots",
+      "urbanfit"
+    ]
+  },
+  {
+    "product_id": "P138",
+    "title": "ThreadCo Everyday Hiking Boots",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Hiking Boots",
+    "price": 136.19,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 212,
+    "bullets": [
+      "Breathable lining",
+      "Waterproof leather",
+      "Vibram outsole",
+      "Made by ThreadCo.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hiking boots",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P139",
+    "title": "ThreadCo Durable Hiking Boots",
+    "brand": "ThreadCo",
+    "category": "Clothing",
+    "item_type": "Hiking Boots",
+    "price": 76.17,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 48,
+    "bullets": [
+      "Vibram outsole",
+      "Waterproof leather",
+      "Breathable lining",
+      "Made by ThreadCo.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hiking boots",
+      "threadco"
+    ]
+  },
+  {
+    "product_id": "P140",
+    "title": "Northline Eco-Friendly Hiking Boots",
+    "brand": "Northline",
+    "category": "Clothing",
+    "item_type": "Hiking Boots",
+    "price": 196.55,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 145,
+    "bullets": [
+      "Breathable lining",
+      "Waterproof leather",
+      "Vibram outsole",
+      "Made by Northline.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "clothing",
+      "hiking boots",
+      "northline"
+    ]
+  },
+  {
+    "product_id": "P141",
+    "title": "HomeEssentials Smart Toaster",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Toaster",
+    "price": 58.01,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 63,
+    "bullets": [
+      "Removable crumb tray",
+      "Defrost and reheat",
+      "Seven browning levels",
+      "Made by HomeEssentials.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "home & kitchen",
+      "homeessentials",
+      "toaster"
+    ]
+  },
+  {
+    "product_id": "P142",
+    "title": "HomeEssentials Premium Toaster",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Toaster",
+    "price": 36.5,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 234,
+    "bullets": [
+      "Defrost and reheat",
+      "Four extra-wide slots",
+      "Removable crumb tray",
+      "Made by HomeEssentials.",
+      "30-day returns."
+    ],
+    "tags": [
+      "home & kitchen",
+      "homeessentials",
+      "toaster"
+    ]
+  },
+  {
+    "product_id": "P143",
+    "title": "BrewMaster Compact Toaster",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Toaster",
+    "price": 81.79,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 177,
+    "bullets": [
+      "Removable crumb tray",
+      "Defrost and reheat",
+      "Four extra-wide slots",
+      "Made by BrewMaster.",
+      "30-day returns."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "toaster"
+    ]
+  },
+  {
+    "product_id": "P144",
+    "title": "BrewMaster Stainless Toaster",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Toaster",
+    "price": 122.66,
+    "currency": "USD",
+    "rating": 3.0,
+    "stock": 82,
+    "bullets": [
+      "Seven browning levels",
+      "Removable crumb tray",
+      "Defrost and reheat",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "toaster"
+    ]
+  },
+  {
+    "product_id": "P145",
+    "title": "BrewMaster Smart Chef Knife Set",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Chef Knife Set",
+    "price": 123.59,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 12,
+    "bullets": [
+      "Full-tang handles",
+      "German stainless steel",
+      "Six knives with block",
+      "Made by BrewMaster.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "chef knife set",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P146",
+    "title": "HomeEssentials Smart Chef Knife Set",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Chef Knife Set",
+    "price": 136.63,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 81,
+    "bullets": [
+      "Sharpener included",
+      "German stainless steel",
+      "Six knives with block",
+      "Made by HomeEssentials.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "chef knife set",
+      "home & kitchen",
+      "homeessentials"
+    ]
+  },
+  {
+    "product_id": "P147",
+    "title": "KitchenCraft Premium Chef Knife Set",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Chef Knife Set",
+    "price": 136.2,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 42,
+    "bullets": [
+      "Six knives with block",
+      "German stainless steel",
+      "Full-tang handles",
+      "Made by KitchenCraft.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "chef knife set",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P148",
+    "title": "KitchenCraft Stainless Chef Knife Set",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Chef Knife Set",
+    "price": 172.63,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 131,
+    "bullets": [
+      "Sharpener included",
+      "Six knives with block",
+      "Full-tang handles",
+      "Made by KitchenCraft.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "chef knife set",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P149",
+    "title": "KitchenCraft Compact Rice Cooker",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Rice Cooker",
+    "price": 47.52,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 92,
+    "bullets": [
+      "Cooks up to 10 cups",
+      "Keep-warm mode",
+      "Steaming basket",
+      "Made by KitchenCraft.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "home & kitchen",
+      "kitchencraft",
+      "rice cooker"
+    ]
+  },
+  {
+    "product_id": "P150",
+    "title": "BrewMaster Smart Rice Cooker",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Rice Cooker",
+    "price": 81.59,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 71,
+    "bullets": [
+      "Keep-warm mode",
+      "Cooks up to 10 cups",
+      "Non-stick inner pot",
+      "Made by BrewMaster.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "rice cooker"
+    ]
+  },
+  {
+    "product_id": "P151",
+    "title": "HomeEssentials Smart Rice Cooker",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Rice Cooker",
+    "price": 73.33,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 175,
+    "bullets": [
+      "Cooks up to 10 cups",
+      "Keep-warm mode",
+      "Steaming basket",
+      "Made by HomeEssentials.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "home & kitchen",
+      "homeessentials",
+      "rice cooker"
+    ]
+  },
+  {
+    "product_id": "P152",
+    "title": "BrewMaster Premium Rice Cooker",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Rice Cooker",
+    "price": 168.98,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 170,
+    "bullets": [
+      "Steaming basket",
+      "Non-stick inner pot",
+      "Cooks up to 10 cups",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "rice cooker"
+    ]
+  },
+  {
+    "product_id": "P153",
+    "title": "KitchenCraft Compact Food Storage Set",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Food Storage Set",
+    "price": 35.37,
+    "currency": "USD",
+    "rating": 4.4,
+    "stock": 103,
+    "bullets": [
+      "Microwave and freezer safe",
+      "20 airtight containers",
+      "Stackable lids",
+      "Made by KitchenCraft.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "food storage set",
+      "home & kitchen",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P154",
+    "title": "BrewMaster Premium Food Storage Set",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Food Storage Set",
+    "price": 19.23,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 136,
+    "bullets": [
+      "Stackable lids",
+      "BPA-free",
+      "20 airtight containers",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "food storage set",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P155",
+    "title": "BrewMaster Stainless Food Storage Set",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Food Storage Set",
+    "price": 51.54,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 196,
+    "bullets": [
+      "Stackable lids",
+      "BPA-free",
+      "20 airtight containers",
+      "Made by BrewMaster.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "food storage set",
+      "home & kitchen"
+    ]
+  },
+  {
+    "product_id": "P156",
+    "title": "HomeEssentials Stainless Food Storage Set",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Food Storage Set",
+    "price": 47.45,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 45,
+    "bullets": [
+      "BPA-free",
+      "Microwave and freezer safe",
+      "Stackable lids",
+      "Made by HomeEssentials.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "food storage set",
+      "home & kitchen",
+      "homeessentials"
+    ]
+  },
+  {
+    "product_id": "P157",
+    "title": "BrewMaster Compact Insulated Water Bottle",
+    "brand": "BrewMaster",
+    "category": "Home & Kitchen",
+    "item_type": "Insulated Water Bottle",
+    "price": 16.24,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 234,
+    "bullets": [
+      "Leak-proof lid",
+      "750 ml",
+      "Stainless steel",
+      "Made by BrewMaster.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "brewmaster",
+      "home & kitchen",
+      "insulated water bottle"
+    ]
+  },
+  {
+    "product_id": "P158",
+    "title": "KitchenCraft Smart Insulated Water Bottle",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Insulated Water Bottle",
+    "price": 14.37,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 125,
+    "bullets": [
+      "750 ml",
+      "Keeps drinks cold 24 h, hot 12 h",
+      "Leak-proof lid",
+      "Made by KitchenCraft.",
+      "30-day returns."
+    ],
+    "tags": [
+      "home & kitchen",
+      "insulated water bottle",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P159",
+    "title": "KitchenCraft Stainless Insulated Water Bottle",
+    "brand": "KitchenCraft",
+    "category": "Home & Kitchen",
+    "item_type": "Insulated Water Bottle",
+    "price": 14.22,
+    "currency": "USD",
+    "rating": 3.1,
+    "stock": 210,
+    "bullets": [
+      "Stainless steel",
+      "750 ml",
+      "Leak-proof lid",
+      "Made by KitchenCraft.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "home & kitchen",
+      "insulated water bottle",
+      "kitchencraft"
+    ]
+  },
+  {
+    "product_id": "P160",
+    "title": "HomeEssentials Premium Insulated Water Bottle",
+    "brand": "HomeEssentials",
+    "category": "Home & Kitchen",
+    "item_type": "Insulated Water Bottle",
+    "price": 26.18,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 148,
+    "bullets": [
+      "Leak-proof lid",
+      "Keeps drinks cold 24 h, hot 12 h",
+      "Stainless steel",
+      "Made by HomeEssentials.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "home & kitchen",
+      "homeessentials",
+      "insulated water bottle"
+    ]
+  },
+  {
+    "product_id": "P161",
+    "title": "PeakPerformance Lightweight Football",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Football",
+    "price": 60.53,
+    "currency": "USD",
+    "rating": 3.2,
+    "stock": 41,
+    "bullets": [
+      "Water-resistant cover",
+      "Machine-stitched panels",
+      "Holds air for weeks",
+      "Made by PeakPerformance.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "football",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P162",
+    "title": "TrailBlaze Eco-Friendly Football",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Football",
+    "price": 43.48,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 80,
+    "bullets": [
+      "Holds air for weeks",
+      "Water-resistant cover",
+      "Size 5 match ball",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "football",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P163",
+    "title": "TrailBlaze Durable Football",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Football",
+    "price": 25.96,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 161,
+    "bullets": [
+      "Machine-stitched panels",
+      "Holds air for weeks",
+      "Size 5 match ball",
+      "Made by TrailBlaze.",
+      "30-day returns."
+    ],
+    "tags": [
+      "football",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P164",
+    "title": "PeakPerformance Ergonomic Football",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Football",
+    "price": 28.53,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 208,
+    "bullets": [
+      "Machine-stitched panels",
+      "Water-resistant cover",
+      "Size 5 match ball",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "football",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P165",
+    "title": "TrailBlaze Eco-Friendly Tennis Racket",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Tennis Racket",
+    "price": 134.53,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 58,
+    "bullets": [
+      "Oversized head",
+      "Cover included",
+      "Graphite frame",
+      "Made by TrailBlaze.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "sports",
+      "tennis racket",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P166",
+    "title": "IronCore Ergonomic Tennis Racket",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Tennis Racket",
+    "price": 216.68,
+    "currency": "USD",
+    "rating": 3.7,
+    "stock": 240,
+    "bullets": [
+      "Pre-strung",
+      "Cover included",
+      "Graphite frame",
+      "Made by IronCore.",
+      "30-day returns."
+    ],
+    "tags": [
+      "ironcore",
+      "sports",
+      "tennis racket"
+    ]
+  },
+  {
+    "product_id": "P167",
+    "title": "TrailBlaze Durable Tennis Racket",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Tennis Racket",
+    "price": 85.6,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 97,
+    "bullets": [
+      "Cover included",
+      "Oversized head",
+      "Pre-strung",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "sports",
+      "tennis racket",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P168",
+    "title": "IronCore Eco-Friendly Tennis Racket",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Tennis Racket",
+    "price": 222.95,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 158,
+    "bullets": [
+      "Oversized head",
+      "Graphite frame",
+      "Cover included",
+      "Made by IronCore.",
+      "30-day returns."
+    ],
+    "tags": [
+      "ironcore",
+      "sports",
+      "tennis racket"
+    ]
+  },
+  {
+    "product_id": "P169",
+    "title": "PeakPerformance Pro Jump Rope",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Jump Rope",
+    "price": 33.43,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 25,
+    "bullets": [
+      "Ball-bearing handles",
+      "Adjustable length",
+      "Counts your jumps",
+      "Made by PeakPerformance.",
+      "30-day returns."
+    ],
+    "tags": [
+      "jump rope",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P170",
+    "title": "TrailBlaze Durable Jump Rope",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Jump Rope",
+    "price": 27.13,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 72,
+    "bullets": [
+      "Ball-bearing handles",
+      "Adjustable length",
+      "Counts your jumps",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "jump rope",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P171",
+    "title": "IronCore Pro Jump Rope",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Jump Rope",
+    "price": 27.72,
+    "currency": "USD",
+    "rating": 3.5,
+    "stock": 137,
+    "bullets": [
+      "Ball-bearing handles",
+      "Counts your jumps",
+      "Tangle-free cable",
+      "Made by IronCore.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "ironcore",
+      "jump rope",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P172",
+    "title": "PeakPerformance Lightweight Jump Rope",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Jump Rope",
+    "price": 19.47,
+    "currency": "USD",
+    "rating": 3.3,
+    "stock": 112,
+    "bullets": [
+      "Adjustable length",
+      "Ball-bearing handles",
+      "Counts your jumps",
+      "Made by PeakPerformance.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "jump rope",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P173",
+    "title": "IronCore Durable Foam Roller",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Foam Roller",
+    "price": 51.71,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 130,
+    "bullets": [
+      "High-density foam",
+      "Eases muscle soreness",
+      "45 cm long",
+      "Made by IronCore.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "foam roller",
+      "ironcore",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P174",
+    "title": "TrailBlaze Ergonomic Foam Roller",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Foam Roller",
+    "price": 24.33,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 115,
+    "bullets": [
+      "High-density foam",
+      "Eases muscle soreness",
+      "Textured surface",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "foam roller",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P175",
+    "title": "TrailBlaze Lightweight Foam Roller",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Foam Roller",
+    "price": 19.8,
+    "currency": "USD",
+    "rating": 4.2,
+    "stock": 139,
+    "bullets": [
+      "Textured surface",
+      "45 cm long",
+      "High-density foam",
+      "Made by TrailBlaze.",
+      "30-day returns."
+    ],
+    "tags": [
+      "foam roller",
+      "sports",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P176",
+    "title": "PeakPerformance Eco-Friendly Foam Roller",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Foam Roller",
+    "price": 49.31,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 133,
+    "bullets": [
+      "45 cm long",
+      "Eases muscle soreness",
+      "Textured surface",
+      "Made by PeakPerformance.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "foam roller",
+      "peakperformance",
+      "sports"
+    ]
+  },
+  {
+    "product_id": "P177",
+    "title": "TrailBlaze Durable Swimming Goggles",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Swimming Goggles",
+    "price": 34.93,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 8,
+    "bullets": [
+      "Anti-fog lenses",
+      "Leak-proof seal",
+      "UV protection",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "sports",
+      "swimming goggles",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P178",
+    "title": "IronCore Lightweight Swimming Goggles",
+    "brand": "IronCore",
+    "category": "Sports",
+    "item_type": "Swimming Goggles",
+    "price": 27.01,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 187,
+    "bullets": [
+      "Leak-proof seal",
+      "Adjustable nose bridge",
+      "UV protection",
+      "Made by IronCore.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "ironcore",
+      "sports",
+      "swimming goggles"
+    ]
+  },
+  {
+    "product_id": "P179",
+    "title": "PeakPerformance Pro Swimming Goggles",
+    "brand": "PeakPerformance",
+    "category": "Sports",
+    "item_type": "Swimming Goggles",
+    "price": 24.51,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 123,
+    "bullets": [
+      "UV protection",
+      "Adjustable nose bridge",
+      "Anti-fog lenses",
+      "Made by PeakPerformance.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "peakperformance",
+      "sports",
+      "swimming goggles"
+    ]
+  },
+  {
+    "product_id": "P180",
+    "title": "TrailBlaze Pro Swimming Goggles",
+    "brand": "TrailBlaze",
+    "category": "Sports",
+    "item_type": "Swimming Goggles",
+    "price": 41.26,
+    "currency": "USD",
+    "rating": 3.6,
+    "stock": 199,
+    "bullets": [
+      "Anti-fog lenses",
+      "Leak-proof seal",
+      "UV protection",
+      "Made by TrailBlaze.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "sports",
+      "swimming goggles",
+      "trailblaze"
+    ]
+  },
+  {
+    "product_id": "P181",
+    "title": "ReadWell Pocket Science Fiction Novel",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Science Fiction Novel",
+    "price": 24.36,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 220,
+    "bullets": [
+      "First in a trilogy",
+      "Award-nominated",
+      "Paperback edition",
+      "Made by ReadWell.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "readwell",
+      "science fiction novel"
+    ]
+  },
+  {
+    "product_id": "P182",
+    "title": "ReadWell Illustrated Science Fiction Novel",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Science Fiction Novel",
+    "price": 19.93,
+    "currency": "USD",
+    "rating": 3.9,
+    "stock": 109,
+    "bullets": [
+      "First in a trilogy",
+      "Epic space adventure",
+      "Paperback edition",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "readwell",
+      "science fiction novel"
+    ]
+  },
+  {
+    "product_id": "P183",
+    "title": "ReadWell Bestselling Science Fiction Novel",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Science Fiction Novel",
+    "price": 19.23,
+    "currency": "USD",
+    "rating": 4.0,
+    "stock": 29,
+    "bullets": [
+      "Award-nominated",
+      "First in a trilogy",
+      "Paperback edition",
+      "Made by ReadWell.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "readwell",
+      "science fiction novel"
+    ]
+  },
+  {
+    "product_id": "P184",
+    "title": "PageTurner Illustrated Science Fiction Novel",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Science Fiction Novel",
+    "price": 12.93,
+    "currency": "USD",
+    "rating": 4.5,
+    "stock": 161,
+    "bullets": [
+      "Epic space adventure",
+      "First in a trilogy",
+      "Award-nominated",
+      "Made by PageTurner.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "pageturner",
+      "science fiction novel"
+    ]
+  },
+  {
+    "product_id": "P185",
+    "title": "ReadWell Bestselling Mystery Thriller",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Mystery Thriller",
+    "price": 23.94,
+    "currency": "USD",
+    "rating": 3.4,
+    "stock": 83,
+    "bullets": [
+      "Detective series",
+      "Fast-paced chapters",
+      "Twist ending",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "mystery thriller",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P186",
+    "title": "ReadWell Collector's Mystery Thriller",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Mystery Thriller",
+    "price": 17.98,
+    "currency": "USD",
+    "rating": 4.8,
+    "stock": 131,
+    "bullets": [
+      "Paperback edition",
+      "Detective series",
+      "Twist ending",
+      "Made by ReadWell.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "mystery thriller",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P187",
+    "title": "Inkwell Press Deluxe Mystery Thriller",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Mystery Thriller",
+    "price": 23.88,
+    "currency": "USD",
+    "rating": 4.2,
+    "stock": 100,
+    "bullets": [
+      "Fast-paced chapters",
+      "Twist ending",
+      "Detective series",
+      "Made by Inkwell Press.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "mystery thriller"
+    ]
+  },
+  {
+    "product_id": "P188",
+    "title": "ReadWell Illustrated Mystery Thriller",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Mystery Thriller",
+    "price": 18.88,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 172,
+    "bullets": [
+      "Fast-paced chapters",
+      "Twist ending",
+      "Paperback edition",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "mystery thriller",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P189",
+    "title": "ReadWell Pocket History Book",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "History Book",
+    "price": 36.83,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 66,
+    "bullets": [
+      "Written by a historian",
+      "Hardcover",
+      "Covers 2,000 years",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "history book",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P190",
+    "title": "ReadWell Illustrated History Book",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "History Book",
+    "price": 17.24,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 171,
+    "bullets": [
+      "Maps and timelines",
+      "Covers 2,000 years",
+      "Written by a historian",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "history book",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P191",
+    "title": "ReadWell Collector's History Book",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "History Book",
+    "price": 40.71,
+    "currency": "USD",
+    "rating": 5.0,
+    "stock": 50,
+    "bullets": [
+      "Covers 2,000 years",
+      "Maps and timelines",
+      "Hardcover",
+      "Made by ReadWell.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "history book",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P192",
+    "title": "Inkwell Press Pocket History Book",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "History Book",
+    "price": 47.18,
+    "currency": "USD",
+    "rating": 3.1,
+    "stock": 246,
+    "bullets": [
+      "Covers 2,000 years",
+      "Maps and timelines",
+      "Hardcover",
+      "Made by Inkwell Press.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "history book",
+      "inkwell press"
+    ]
+  },
+  {
+    "product_id": "P193",
+    "title": "PageTurner Illustrated Self-Help Book",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Self-Help Book",
+    "price": 30.96,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 192,
+    "bullets": [
+      "Paperback edition",
+      "Bestselling author",
+      "Exercises in every chapter",
+      "Made by PageTurner.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "pageturner",
+      "self-help book"
+    ]
+  },
+  {
+    "product_id": "P194",
+    "title": "Inkwell Press Collector's Self-Help Book",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Self-Help Book",
+    "price": 17.98,
+    "currency": "USD",
+    "rating": 4.6,
+    "stock": 128,
+    "bullets": [
+      "Paperback edition",
+      "Practical daily habits",
+      "Exercises in every chapter",
+      "Made by Inkwell Press.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "self-help book"
+    ]
+  },
+  {
+    "product_id": "P195",
+    "title": "Inkwell Press Illustrated Self-Help Book",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Self-Help Book",
+    "price": 21.49,
+    "currency": "USD",
+    "rating": 4.9,
+    "stock": 108,
+    "bullets": [
+      "Paperback edition",
+      "Exercises in every chapter",
+      "Bestselling author",
+      "Made by Inkwell Press.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "self-help book"
+    ]
+  },
+  {
+    "product_id": "P196",
+    "title": "Inkwell Press Bestselling Self-Help Book",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Self-Help Book",
+    "price": 11.74,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 188,
+    "bullets": [
+      "Bestselling author",
+      "Practical daily habits",
+      "Exercises in every chapter",
+      "Made by Inkwell Press.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "self-help book"
+    ]
+  },
+  {
+    "product_id": "P197",
+    "title": "PageTurner Deluxe Photography Guide",
+    "brand": "PageTurner",
+    "category": "Books",
+    "item_type": "Photography Guide",
+    "price": 48.17,
+    "currency": "USD",
+    "rating": 3.8,
+    "stock": 63,
+    "bullets": [
+      "Camera settings explained",
+      "Composition tips",
+      "Full-colour photos",
+      "Made by PageTurner.",
+      "1-year warranty."
+    ],
+    "tags": [
+      "books",
+      "pageturner",
+      "photography guide"
+    ]
+  },
+  {
+    "product_id": "P198",
+    "title": "Inkwell Press Illustrated Photography Guide",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Photography Guide",
+    "price": 48.03,
+    "currency": "USD",
+    "rating": 4.1,
+    "stock": 126,
+    "bullets": [
+      "Camera settings explained",
+      "Phone and DSLR",
+      "Composition tips",
+      "Made by Inkwell Press.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "photography guide"
+    ]
+  },
+  {
+    "product_id": "P199",
+    "title": "ReadWell Pocket Photography Guide",
+    "brand": "ReadWell",
+    "category": "Books",
+    "item_type": "Photography Guide",
+    "price": 21.27,
+    "currency": "USD",
+    "rating": 4.7,
+    "stock": 146,
+    "bullets": [
+      "Full-colour photos",
+      "Phone and DSLR",
+      "Composition tips",
+      "Made by ReadWell.",
+      "30-day returns."
+    ],
+    "tags": [
+      "books",
+      "photography guide",
+      "readwell"
+    ]
+  },
+  {
+    "product_id": "P200",
+    "title": "Inkwell Press Pocket Photography Guide",
+    "brand": "Inkwell Press",
+    "category": "Books",
+    "item_type": "Photography Guide",
+    "price": 28.8,
+    "currency": "USD",
+    "rating": 4.3,
+    "stock": 153,
+    "bullets": [
+      "Composition tips",
+      "Phone and DSLR",
+      "Camera settings explained",
+      "Made by Inkwell Press.",
+      "2-year warranty."
+    ],
+    "tags": [
+      "books",
+      "inkwell press",
+      "photography guide"
+    ]
+  }
+]

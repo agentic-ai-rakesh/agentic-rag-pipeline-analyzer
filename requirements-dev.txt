@@ -1,0 +1,4 @@
+# Tests: .venv/bin/pip install -r requirements-dev.txt, then make test
+-r requirements.txt
+pytest>=8
+httpx>=0.27            # FastAPI TestClient

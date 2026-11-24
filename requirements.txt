@@ -1,0 +1,22 @@
+# Python packages for main_rag.py (Python 3.10+)
+numpy>=1.21
+faiss-cpu>=1.8          # vector store (FAISS index)
+python-dotenv>=1.0
+
+# FastAPI backend (api.py)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9   # file uploads
+
+# Streamlit UI (app.py)
+streamlit>=1.40
+requests>=2.31
+
+# System dependency (not installable with pip):
+#   pdftotext from poppler-utils -> sudo apt install poppler-utils
+litellm>=1.50
+langgraph>=1.2
+langchain>=1.4
+langchain-core>=1.7
+langsmith>=0.14
+pymongo>=4.6           # chat history and product search (MongoDB)

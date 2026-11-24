@@ -1,0 +1,30 @@
+# Secrets: only .env.example (placeholders) is committed
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Data the app creates at run time
+vector_store/
+answer_cache/
+eval_sets/
+
+# Your own documents (may hold personal data, e.g. a CV)
+docs/*
+!docs/.gitkeep
+
+# Editors, OS, logs
+.vscode/
+.idea/
+.DS_Store
+*.log

@@ -1,0 +1,63 @@
+# Sample prompts for the Product page (http://localhost:8501/product)
+#
+# Format: one prompt per line, fields separated by " | "
+#
+#   Prompt: <text to type in the question box>
+#   | Category: <category to click in the left panel, or All categories>
+#   | Price: <min-max in $ for the Filters box, or any>
+#   | Expect: <what should come first, and the confidence>
+#
+# How to use: pick the category in the left panel, set the price range, type the
+# prompt and press Enter or click Search. Default thresholds: min match score
+# 0.10, confidence threshold 0.25.
+#
+# Scores come from shared words, so prompts that use the products' own words
+# (item name, features, brand) score highest. 20% of each category is out of
+# stock; results still include them and show "out of stock".
+
+## Electronics
+Prompt: noise cancelling headphones | Category: Electronics | Price: any | Expect: Headphones, high confidence
+Prompt: smartwatch with sleep tracking and GPS | Category: Electronics | Price: any | Expect: Smartwatch, high confidence
+Prompt: bluetooth speaker with 360-degree sound | Category: Electronics | Price: 0-150 | Expect: Bluetooth Speaker, high confidence
+Prompt: wireless earbuds with charging case | Category: Electronics | Price: any | Expect: Wireless Earbuds, high confidence
+Prompt: power bank that charges a laptop | Category: Electronics | Price: 0-60 | Expect: Power Bank, high confidence
+Prompt: TechNova headphones | Category: All categories | Price: any | Expect: TechNova Headphones first
+
+## Clothing
+Prompt: running shoes with cushioned midsole | Category: Clothing | Price: any | Expect: Running Shoes, high confidence
+Prompt: waterproof rain jacket with hood | Category: Clothing | Price: 0-200 | Expect: Rain Jacket, high confidence
+Prompt: cotton fleece hoodie | Category: Clothing | Price: 0-80 | Expect: Hoodie, high confidence
+Prompt: slim fit stretch denim jeans | Category: Clothing | Price: any | Expect: Denim Jeans, high confidence
+Prompt: merino wool socks | Category: Clothing | Price: 0-30 | Expect: Wool Socks, high confidence
+
+## Home & Kitchen
+Prompt: programmable coffee maker | Category: Home & Kitchen | Price: any | Expect: Coffee Maker, high confidence
+Prompt: blender that crushes ice | Category: Home & Kitchen | Price: 0-200 | Expect: Blender, high confidence
+Prompt: air fryer with digital presets | Category: Home & Kitchen | Price: any | Expect: Air Fryer, high confidence
+Prompt: non-stick pan for induction | Category: Home & Kitchen | Price: 0-80 | Expect: Non-Stick Pan, high confidence
+Prompt: electric kettle with temperature control | Category: Home & Kitchen | Price: any | Expect: Electric Kettle, high confidence
+
+## Sports
+Prompt: non-slip yoga mat | Category: Sports | Price: 0-50 | Expect: Yoga Mat, high confidence
+Prompt: adjustable dumbbell set | Category: Sports | Price: any | Expect: Dumbbell Set, high confidence
+Prompt: hiking backpack with rain cover | Category: Sports | Price: 0-150 | Expect: Hiking Backpack, high confidence
+Prompt: resistance bands for travel | Category: Sports | Price: any | Expect: Resistance Bands, high confidence
+Prompt: cycling helmet with safety light | Category: Sports | Price: any | Expect: Cycling Helmet, high confidence
+
+## Books
+Prompt: award-winning bestseller novel | Category: Books | Price: any | Expect: Bestseller Novel, high confidence
+Prompt: cookbook with vegetarian recipes | Category: Books | Price: 0-40 | Expect: Cookbook, high confidence
+Prompt: python programming guide for beginners | Category: Books | Price: any | Expect: Python Programming Guide, high confidence
+Prompt: travel guide with maps and budget tips | Category: Books | Price: any | Expect: Travel Guide, high confidence
+Prompt: illustrated children's picture book | Category: Books | Price: 0-20 | Expect: Children's Picture Book, high confidence
+
+## Across all categories
+Prompt: waterproof | Category: All categories | Price: any | Expect: Bluetooth Speakers and Rain Jackets, low confidence (one word)
+Prompt: lightweight | Category: All categories | Price: 30-150 | Expect: lightweight items from several categories, low confidence (one word)
+Prompt: 2-year warranty | Category: All categories | Price: any | Expect: products with a 2-year warranty, high confidence
+
+## Edge cases (to see the confidence panel change)
+Prompt: wireless headphones | Category: Books | Price: any | Expect: no match (wrong category)
+Prompt: coffee maker | Category: Home & Kitchen | Price: 0-20 | Expect: no match (no coffee maker that cheap)
+Prompt: gaming laptop | Category: All categories | Price: any | Expect: low confidence (no laptops; only power banks mention "laptop")
+Prompt: pizza | Category: All categories | Price: any | Expect: no match (no shared words)

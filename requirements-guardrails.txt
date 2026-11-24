@@ -1,0 +1,18 @@
+# Optional guardrail engines (choose them in the UI's Guardrails box).
+# The built-in engine needs none of these.
+-r requirements.txt
+
+# Microsoft Presidio: PII detection and redaction (+ spaCy English model below)
+presidio-analyzer>=2.2
+presidio-anonymizer>=2.2
+spacy>=3.7,<3.9
+# After installing: .venv/bin/python -m spacy download en_core_web_md
+
+# NVIDIA NeMo Guardrails: rule framework (input/output rails as actions)
+nemoguardrails>=0.11
+
+# Guardrails AI: validator framework (custom validators, no Hub token needed)
+guardrails-ai>=0.5
+
+# Llama Guard runs through Ollama (not pip): https://ollama.com
+#   ollama pull llama-guard3:1b
