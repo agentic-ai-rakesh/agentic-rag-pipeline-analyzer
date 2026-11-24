@@ -495,7 +495,7 @@ rag/
 ## Setup (Ubuntu)
 
 ```bash
-git clone https://github.com/rakeshrex0505/agentic-rag-pipeline-analyzer.git
+git clone https://github.com/agentic-ai-rakesh/agentic-rag-pipeline-analyzer.git
 cd agentic-rag-pipeline-analyzer
 ```
 
