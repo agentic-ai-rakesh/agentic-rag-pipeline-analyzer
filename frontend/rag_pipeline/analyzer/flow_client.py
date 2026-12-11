@@ -10,13 +10,15 @@ from utils.api_client import API_URL
 FLOW_URL = f"{API_URL}/rag/flow"
 
 
-def call_flow(action, step=None, params=None, upload=None):
+def call_flow(action, step=None, params=None, upload=None, stepwise=False):
     """POST /rag/flow; stores the new state, or shows the API's error."""
     data = {"action": action, "params": json.dumps(params or {})}
     if action != "start":
         data["session_id"] = st.session_state.flow["session_id"]
     if step:
         data["step"] = step
+    if stepwise:  # source with auto_run: run only the source; auto_step runs the rest
+        data["stepwise"] = "true"
     files = {"file": (upload.name, upload.getvalue(), upload.type or "application/octet-stream")} \
         if upload is not None else None
     try:

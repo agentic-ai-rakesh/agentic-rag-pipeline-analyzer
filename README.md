@@ -66,7 +66,7 @@ The repo holds two apps, with a FastAPI **backend** and a Streamlit **frontend**
 You can use it three ways:
 
 - **Web UI:** `frontend/app.py` (Streamlit), with the four pages above.
-- **API:** `backend/main.py` (FastAPI), with docs at http://localhost:8000/docs.
+- **API:** `backend/main.py` (FastAPI), with docs at http://localhost:8100/docs.
 - **Terminal:** `make cli`, a one-shot RAG search over the PDFs in `PDF_FOLDER`, with the `.env` settings.
 
 ## How it works
@@ -539,7 +539,7 @@ Relative data paths are taken from the repo root (`backend/utils/config.py`).
 
 | Section | Variables (default in `.env.example`) |
 |---|---|
-| Frontend | `API_URL` (`http://localhost:8000`) |
+| Frontend | `API_URL` (`http://localhost:8100`) |
 | Keys and services | `OPENROUTER_API_KEY` (empty), `OLLAMA_URL` (`http://localhost:11434`), `MONGO_URI` (`mongodb://USERNAME:PASSWORD@localhost:27017/?authSource=admin`), `LANGSMITH_TRACING` (`true`, active only with a key), `LANGSMITH_API_KEY` (empty), `LANGSMITH_PROJECT` (`rag-pipeline-analyzer`) |
 | Data folders | `PDF_FOLDER` (`docs`), `VECTOR_STORE_DIR` (`vector_store`), `EVAL_SETS_DIR` (`eval_sets`), `ANSWER_CACHE_DIR` (`answer_cache`) |
 | Model router | `LLM_ROUTER_MODEL` (`gemini-lite`), `LLM_TEMPERATURE` (0.2), `LLM_MAX_TOKENS` (800), `LLM_TIMEOUT_SECONDS` (60), `LLM_LOCAL_TIMEOUT_SECONDS` (180), `LLM_REASONING_MIN_TOKENS` (4000), `LLM_REASONING_EFFORT` (`low`) |
@@ -557,8 +557,8 @@ values. In the UI, the ⭐ recommendation replaces any field you leave empty.
 | Command | What it does |
 |---|---|
 | `make run` | Starts the API and the UI together. Ctrl+C stops both. |
-| `make api` | Starts only the API at http://localhost:8000 (docs at `/docs`), with auto-reload. |
-| `make ui` | Starts only the UI at http://localhost:8501. Start the API first. |
+| `make api` | Starts only the API at http://localhost:8100 (docs at `/docs`), with auto-reload. |
+| `make ui` | Starts only the UI at http://localhost:8600. Start the API first. |
 | `make cli` | Starts the interactive terminal version over `PDF_FOLDER` (type `exit` to quit). |
 | `make cli Q="what is RAG?"` | Runs one question in the terminal. |
 | `make seed-products` | Loads the 200 sample products into MongoDB. |
@@ -575,12 +575,12 @@ port, also set `API_URL` in `.env`.
 
 ## API
 
-Docs: http://localhost:8000/docs
+Docs: http://localhost:8100/docs
 
 | Endpoint | Purpose |
 |---|---|
 | `GET /health` | Status, the 7 steps, the PDFs in `PDF_FOLDER` and the status of each guardrail engine |
-| `POST /rag/flow` | The pipeline one stage at a time (multipart form). `action` is `start`, `state`, `submit` (with `step`, `params` as JSON and `file`), `goto`, `apply_best` or `end`. Details: [backend/rag_pipeline/README.md](backend/rag_pipeline/README.md#api-post-ragflow) |
+| `POST /rag/flow` | The pipeline one stage at a time (multipart form). `action` is `start`, `state`, `submit` (with `step`, `params` as JSON and `file`), `auto_step`, `goto`, `apply_best` or `end`. Details: [backend/rag_pipeline/README.md](backend/rag_pipeline/README.md#api-post-ragflow) |
 | `GET /rag/ask` | The saved pipelines (`completed` = all 7 stages done), the models (`available`, or `why` not), the agents, the router model and cache stats |
 | `POST /rag/ask` | A question, through the orchestrator agent. The JSON body has `query` and either `pipeline` (a saved index name, or `"auto"`) or `session_id` (a finished flow). Optional fields: `top_k`, `llm`, `model` (`"auto"` or a model id), `cache`, `cache_threshold`, `query_rewrite` (`off`/`fallback`/`always`), `save_chat`, `chat_id`, `retry`. It returns the ranked `results`, `guardrails`, `message`, `llm` (answer, model, tokens, cost, or `error`), `agent` (route, trace, fallback), `cache`, `settings`, `step_timings`, `processing_seconds` and `load_seconds` |
 | `POST /rag/ask/upload` | Like `POST /rag/ask`, with a .pdf or .docx attached. The ingestion agent adds it as a pipeline first |

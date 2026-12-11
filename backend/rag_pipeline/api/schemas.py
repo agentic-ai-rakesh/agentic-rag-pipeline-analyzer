@@ -42,6 +42,7 @@ class FlowResponse(BaseModel):
     # waiting_seconds (current form shown so far), total_input_seconds, total_processing_seconds
     timing: dict[str, float] = {}
     message: str = ""
+    auto_stopped: Optional[bool] = None  # auto_step: the stage failed, auto-run stops there
 
 
 class AskRequest(BaseModel):

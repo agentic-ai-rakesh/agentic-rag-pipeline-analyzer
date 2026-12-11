@@ -118,10 +118,12 @@ def render_fields(ask):
                                           key=key, help=help_)
                 continue
             elif item.get("highlight"):
-                # The main input (the question / prompt): a highlighted label above a bare box.
+                # The main input (the question / prompt): a highlighted label above a tall box,
+                # so a long prompt stays readable.
                 st.markdown(f'<div class="rag-highlight">💬 {label}</div>', unsafe_allow_html=True)
-                value = st.text_input(label, value=default or "", placeholder=item.get("placeholder"),
-                                      key=key, help=help_, label_visibility="collapsed")
+                value = st.text_area(label, value=default or "", placeholder=item.get("placeholder"),
+                                     key=key, help=help_, label_visibility="collapsed",
+                                     height=150).strip()
             else:  # text
                 # No on_change: a stage (including a search) runs only when its button is clicked.
                 value = st.text_input(label, value=default or "", placeholder=item.get("placeholder"),

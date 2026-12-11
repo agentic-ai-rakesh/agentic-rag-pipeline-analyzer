@@ -12,7 +12,7 @@ Usage, from the repo root (start the API first):
     make api      # or: .venv/bin/python -m uvicorn main:app --app-dir backend
     make ui       # or: .venv/bin/python -m streamlit run frontend/app.py
 
-Set API_URL in .env if the API is not on http://localhost:8000.
+Set API_URL in .env if the API is not on http://localhost:8100.
 """
 
 import streamlit as st

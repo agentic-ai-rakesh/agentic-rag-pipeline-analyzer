@@ -33,7 +33,7 @@ Query/Prompt, and `utils/` for what both use. Dependencies go one way:
 | `session.py` | `FlowSession`: each browser's progress, kept in memory; `STEPS`; `new/get/end_session` |
 | `forms.py` | Form field helpers: the forms are JSON, so any UI can draw them |
 | `stages/` | One file per stage, each with `ask_<stage>()` (the form) and `run_<stage>()` (the processing): `source.py` (1. Document), `chunking.py` (2), `embedding.py` (3), `vector_store.py` (4), `evals.py` (5), `guardrails.py` (6), `retrieval.py` (7: requery, search, rerank, suggestions, step timings). `__init__.py` has the `ASK` / `RUN` tables |
-| `flow.py` | `describe`, `submit`, `auto_run`, `goto`, `apply_best`; recommendations; saving the finished pipeline |
+| `flow.py` | `describe`, `submit`, `auto_run`, `auto_step`, `goto`, `apply_best`; recommendations; saving the finished pipeline |
 | `advisor.py` | Recommends each stage's settings from measurements of your document and index |
 | `eval_metrics.py` | Test sets, relevance matching, retrieval metrics and the settings comparison (used by `stages/evals.py`) |
 
@@ -73,7 +73,7 @@ interface (`make cli`).
 
 ## Web UI (RAG page)
 
-Open http://localhost:8501. The page is a wizard: each stage shows a form, and
+Open http://localhost:8600. The page is a wizard: each stage shows a form, and
 nothing runs until you click its button.
 
 | Step | You choose | You get back |
@@ -89,13 +89,19 @@ nothing runs until you click its button.
 **Quick start (auto-run).** At step 1, tick **Run all steps with the
 recommended values** before **Load document**. The server then runs Chunking,
 Embeddings, Vector store, Evals and Guardrails one after another, each with its
-⭐ recommended values, and stops at Retrieval for your question. Those steps are
+⭐ recommended values, and stops at Retrieval for your question. The page runs them
+one at a time: a box at the top shows which step is processing (with the time of
+each finished one and a **Stop after this step** button), and the right panel's
+timing table shows the step as running… and fills in its time before the next
+step starts. Those steps are
 marked **⚡ auto** in the sidebar and the timing table, and you can still
 **Edit** any of them; a step you run yourself loses its ⚡ mark. If a step fails,
 auto-run stops there and shows its form. Note that the recommendation saves the
 index under a name taken from the source, so auto-running the same URL or file
 again replaces that saved index (the closing note says so). In the API, send
-`"auto_run": true` in the source step's `params`; each step in `steps` has `auto`.
+`"auto_run": true` in the source step's `params` (the API runs every step in that
+one call), or add `stepwise=true` to run only the source and then call
+`action=auto_step` once per step, as the page does. Each step in `steps` has `auto`.
 
 - **Left sidebar:** every stage with ✅ done, ▶️ current or ⏳ pending, a one-line
   summary, and an **Edit** button. Edit shows that stage's form again with your
@@ -268,7 +274,7 @@ Without it, the stage shows an error that says what to install.
 
 Once a pipeline has run all 7 stages, you can ask it questions directly, with
 no document, chunking or other setup: open **Query/Prompt →** at the
-top right of the main page, or http://localhost:8501/ask.
+top right of the main page, or http://localhost:8600/ask.
 
 - **Left sidebar:** the pipelines you can ask:
   - ✅ a saved index whose flow finished all 7 stages: its settings are reused
@@ -518,16 +524,20 @@ A multipart form (so the same call can carry a file) with these fields:
 
 | Field | Meaning |
 |---|---|
-| `action` | `start`, `submit` (default), `goto`, `apply_best`, `state` or `end` |
+| `action` | `start`, `submit` (default), `auto_step`, `goto`, `apply_best`, `state` or `end` |
 | `session_id` | From the `start` response; required for every other action |
 | `step` | The stage to `submit` or `goto`: `source`, `chunking`, `embedding`, `vector_store`, `evals`, `guardrails`, `retrieval` |
 | `params` | JSON object with the stage's field values; missing fields use their defaults |
 | `file` | The .pdf/.docx file, for `submit` of `source` with `source_type: "upload"` |
+| `stepwise` | `true` with `auto_run` at source: run only the source, then use `auto_step` |
 
 - `start`: creates a session and asks for the document.
 - `submit`: runs `step`, returns its result and the next stage's form. You can
   only submit the current stage or an earlier one. Re-running an earlier stage
   clears the stages after it. `retrieval` can be submitted again and again.
+- `auto_step`: runs the current stage (Chunking to Guardrails) with its ⭐
+  recommended values, one stage of auto-run. At Retrieval the `message` says
+  auto-run is done; if the stage fails, `auto_stopped` is true and its form is shown.
 - `goto`: makes a finished stage current again, to change it.
 - `apply_best`: re-runs chunking, embedding and the vector store with the best
   combination from Evals' compare settings.
@@ -560,7 +570,7 @@ Errors return 400 with a `detail` message (for example an unsupported file or
 a stage that isn't reached yet), and 404 for an unknown or expired session.
 
 ```bash
-F=localhost:8000/rag/flow
+F=localhost:8100/rag/flow
 SID=$(curl -s -X POST $F -F action=start | python3 -c 'import sys,json; print(json.load(sys.stdin)["session_id"])')
 curl -X POST $F -F session_id=$SID -F step=source -F 'params={"source_type":"upload"}' -F file=@my_notes.pdf
 curl -X POST $F -F session_id=$SID -F step=chunking -F 'params={"method":"recursive_chunk","size":120,"overlap":20}'
@@ -579,7 +589,7 @@ form.append("session_id", sessionId);
 form.append("step", "source");
 form.append("params", JSON.stringify({ source_type: "upload" }));
 form.append("file", fileInput.files[0]);
-const state = await (await fetch("http://localhost:8000/rag/flow", { method: "POST", body: form })).json();
+const state = await (await fetch("http://localhost:8100/rag/flow", { method: "POST", body: form })).json();
 // state.ask.fields describes the next form to show
 ```
 
@@ -670,7 +680,7 @@ running the stage with it returns that message.
 Through the API, guardrails are the `guardrails` stage of `POST /rag/flow`, for example:
 
 ```bash
-curl -X POST localhost:8000/rag/flow -F session_id=$SID -F step=guardrails \
+curl -X POST localhost:8100/rag/flow -F session_id=$SID -F step=guardrails \
   -F 'params={"engine":"presidio","pii_entities":["EMAIL_ADDRESS","PERSON"]}'
 ```
 
@@ -697,7 +707,7 @@ in `.env`.
 | `CROSS_ENCODER_MODEL` | `cross-encoder/ms-marco-MiniLM-L-6-v2` | Model used when `RERANKER=cross_encoder` |
 | `MAX_PREVIEW_CHARS` | `500` | Characters of each chunk shown |
 | `PDFTOTEXT_BIN` | `pdftotext` | Path to the `pdftotext` program |
-| `API_URL` | `http://localhost:8000` | Where the UI finds the API |
+| `API_URL` | `http://localhost:8100` | Where the UI finds the API |
 | `VECTOR_STORE_DIR` | `vector_store` | Folder where saved FAISS indexes go (relative to the project folder) |
 | `EVAL_SETS_DIR` | `eval_sets` | Folder where saved test sets go |
 | `MONGO_URI` | (none) | MongoDB connection string for `product_search/` |

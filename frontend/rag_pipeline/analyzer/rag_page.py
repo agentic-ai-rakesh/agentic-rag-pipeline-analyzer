@@ -14,7 +14,7 @@ Layout:
     main column    results of finished stages, then the current stage's form
     right column   link to the Product page, session info, question history
 
-Set API_URL in .env if the API is not on http://localhost:8000.
+Set API_URL in .env if the API is not on http://localhost:8100.
 """
 
 import streamlit as st
@@ -119,6 +119,11 @@ if pending is not None:
 
 steps = flow["steps"]
 current = flow["current_step"]
+# "Run all steps with the recommended values": one stage per rerun (auto_step), so the page
+# shows which stage is running and the right panel's times update after each one.
+auto_running = st.session_state.get("auto_running", False) and current != "retrieval"
+if not auto_running:
+    st.session_state.pop("auto_running", None)
 
 with st.sidebar:
     st.header("RAG pipeline")
@@ -129,10 +134,12 @@ with st.sidebar:
             st.caption(step["summary"])
         if step["status"] == "done" and step["name"] != current:
             if st.button("Edit", key=f"edit_{step['name']}"):
+                st.session_state.pop("auto_running", None)
                 call_flow("goto", step=step["name"])
                 st.rerun()
     st.markdown("---")
     if st.button("Start over"):
+        st.session_state.pop("auto_running", None)
         call_flow("end")  # the API returns 204; the next line starts a new flow
         call_flow("start")
         st.rerun()
@@ -148,7 +155,10 @@ with right:
     st.subheader("⏱️ Time per step")
     rows = []
     for step in steps:
-        if step["status"] == "current":
+        if step["status"] == "current" and auto_running:
+            rows.append({"Step": f"⚙️ {step['title']}", "Your input": "⚡ auto",
+                         "Processing": "running…"})
+        elif step["status"] == "current":
             waiting = f"{fmt_seconds(flow['timing']['waiting_seconds'])} so far"
             if step.get("runs"):  # retrieval: questions already asked
                 waiting += f" (last {fmt_seconds(step['input_seconds'])})"
@@ -195,11 +205,28 @@ with main:
     # Results of the finished stages before the current one; the latest is open.
     finished = [s["name"] for s in steps if s["status"] == "done" and s["name"] != "retrieval"]
     current_index = [s["name"] for s in steps].index(current)
+
+    # Auto-run: which stage is running, at the top while the finished results stay folded.
+    if auto_running:
+        number = current_index + 1
+        with st.container(border=True):
+            st.subheader(f"⚙️ Running all steps with the recommended values ({number} of {len(steps)})")
+            for i, step in enumerate(steps):
+                if step["name"] == "retrieval":
+                    break
+                if i < current_index:
+                    st.markdown(f"✅ {i + 1}. {step['title']} · {fmt_seconds(step.get('processing_seconds'))}")
+                elif i == current_index:
+                    st.markdown(f"⚙️ **{i + 1}. {step['title']}: processing…**")
+                else:
+                    st.markdown(f"⏳ {i + 1}. {step['title']}")
+            st.button("⏹ Stop after this step", key="auto_stop",
+                      on_click=lambda: st.session_state.pop("auto_running", None))
     finished = [name for name in finished if [s["name"] for s in steps].index(name) < current_index]
     for name in finished:
         title = next(s["title"] for s in steps if s["name"] == name)
         summary = next(s["summary"] for s in steps if s["name"] == name)
-        with st.expander(f"✅ {title}: {summary}", expanded=name == flow.get("ran")):
+        with st.expander(f"✅ {title}: {summary}", expanded=name == flow.get("ran") and not auto_running):
             show_params(next(s["params"] for s in steps if s["name"] == name))
             SHOW[name](flow["results"][name])
 
@@ -207,6 +234,15 @@ with main:
         st.error(st.session_state.flow_error)
     if flow.get("message"):
         st.info(flow["message"])
+
+    if auto_running:
+        with st.spinner(f"Step {current_index + 1} of {len(steps)}: {SPINNER.get(current, 'Working...')}"):
+            call_flow("auto_step")
+        state = st.session_state.flow
+        if st.session_state.get("flow_error") or state.get("auto_stopped") \
+                or state["current_step"] == current:
+            st.session_state.pop("auto_running", None)  # failed: the stage's form is shown
+        st.rerun()
 
     ask = flow["ask"]
     with st.container(border=True):
@@ -219,8 +255,12 @@ with main:
         clicked = st.button(ask["submit_label"], type="primary")
 
     if clicked:
+        auto = current == "source" and bool(values.get("auto_run"))
         with st.spinner(SPINNER.get(current, "Working...")):
-            call_flow("submit", step=current, params=values, upload=upload)
+            call_flow("submit", step=current, params=values, upload=upload, stepwise=auto)
+        if auto and not st.session_state.get("flow_error") \
+                and st.session_state.flow["current_step"] != "source":
+            st.session_state.auto_running = True
         st.rerun()
 
     # The retrieval answer goes under its question box; ask again as often as you like.

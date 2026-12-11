@@ -7,7 +7,7 @@ FastAPI backend: one app for both apps.
     /watch/...      LangSmith traces for the Pipeline Watch page (lang_smith/api.py)
 
 Run from the repo root (backend/ is the import root):
-    .venv/bin/python -m uvicorn main:app --app-dir backend --reload   # http://localhost:8000/docs
+    .venv/bin/python -m uvicorn main:app --app-dir backend --reload   # http://localhost:8100/docs
 or simply: make api
 """
 

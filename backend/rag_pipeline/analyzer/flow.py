@@ -113,8 +113,12 @@ def describe(session, ran=None, message=""):
         "message": message,
     }
 
-def submit(session, step, params, upload=None, respond=True, auto=False):
-    """Process `step` with the user's params, then move to the next stage."""
+def submit(session, step, params, upload=None, respond=True, auto=False, chain=True):
+    """
+    Process `step` with the user's params, then move to the next stage.
+    `chain=False`: a source with auto_run does not run the other stages here; the UI then
+    calls auto_step once per stage, so it can show each one running.
+    """
     if step not in STEP_NAMES:
         raise FlowError(f"Unknown step {step!r}; steps are: {', '.join(STEP_NAMES)}.")
     index = STEP_NAMES.index(step)
@@ -177,7 +181,7 @@ def submit(session, step, params, upload=None, respond=True, auto=False):
     (session.auto_steps.add if auto else session.auto_steps.discard)(step)
     if step == "retrieval":
         save_pipeline(session)
-    if step == "source" and values.get("auto_run"):
+    if step == "source" and values.get("auto_run") and chain:
         return auto_run(session)
     return describe(session, ran=step) if respond else None
 
@@ -187,25 +191,48 @@ def auto_run(session):
     (submit fills missing fields with the recommendation), then ask for a question.
     Stops at a stage that fails, so the user can fix it there.
     """
-    ran = STEP_NAMES[session.current - 1]
+    state = None
+    while STEP_NAMES[session.current] != "retrieval":
+        state = auto_step(session)
+        if state.get("auto_stopped"):
+            break
+    return state or describe(session)
+
+def auto_step(session):
+    """
+    Run the current stage (before Retrieval) with its recommended values, as auto-run does
+    for each stage. The response says which stage ran; at Retrieval its message says
+    auto-run is done, and after a failure `auto_stopped` is set.
+    """
+    step = STEP_NAMES[session.current]
+    if step == "retrieval":
+        raise FlowError("Auto-run is done: the flow is waiting for a question at Retrieval.")
+    if step == "source":
+        raise FlowError("Load the document first.")
     # The recommendation saves the index under a name from the source: note a replacement.
-    existing = (vector_store.VECTOR_STORE_DIR
-                / f"{vector_store.safe_name(default_index_name(session))}.faiss").is_file()
-    for step in STEP_NAMES[session.current: STEP_NAMES.index("retrieval")]:
-        try:
-            submit(session, step, {}, respond=False, auto=True)
-        except FlowError as exc:
-            return describe(session, ran=ran, message=(
-                f"Auto-run stopped at {STEP_TITLES[step]}: {exc} Check its values below and run it; "
-                "the steps before it are done."))
-        ran = step
+    existing = step == "vector_store" and (
+        vector_store.VECTOR_STORE_DIR
+        / f"{vector_store.safe_name(default_index_name(session))}.faiss").is_file()
+    session.asked_at.pop(step, None)  # nobody typed anything: no input time
+    try:
+        submit(session, step, {}, respond=False, auto=True)
+    except FlowError as exc:
+        state = describe(session, ran=STEP_NAMES[session.current - 1], message=(
+            f"Auto-run stopped at {STEP_TITLES[step]}: {exc} Check its values below and run it; "
+            "the steps before it are done."))
+        state["auto_stopped"] = True
+        return state
+    if existing and "saved" in (session.results.get("vector_store") or {}):
+        session.data["_auto_replaced"] = True
+    if STEP_NAMES[session.current] != "retrieval":
+        return describe(session, ran=step)
     done = [STEP_TITLES[s] for s in STEP_NAMES if s in session.auto_steps]
     message = (f"Ran {', '.join(done)} with the recommended values. Ask your question below; "
                "use Edit on any step to change it.")
     saved = (session.results.get("vector_store") or {}).get("saved")
-    if saved and existing and "vector_store" in session.auto_steps:
+    if saved and session.data.pop("_auto_replaced", False) and "vector_store" in session.auto_steps:
         message += f" The saved index {Path(saved['index']).stem} was replaced with this one."
-    return describe(session, ran=ran, message=message)
+    return describe(session, ran=step, message=message)
 
 def goto(session, step):
     """Go back to a finished stage to change it (nothing is cleared until it is re-run)."""

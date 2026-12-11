@@ -15,7 +15,7 @@ from rag_pipeline.api.schemas import FlowResponse
 
 router = APIRouter(prefix="/rag", tags=["RAG pipeline: flow"])
 
-FLOW_ACTIONS = ["start", "state", "submit", "goto", "apply_best", "end"]
+FLOW_ACTIONS = ["start", "state", "submit", "auto_step", "goto", "apply_best", "end"]
 MAX_UPLOAD_BYTES = 50 * 1024 * 1024
 
 
@@ -26,6 +26,8 @@ def rag_flow_endpoint(
     step: Optional[str] = Form(None, description="Stage to submit or go to"),
     params: str = Form("{}", description="JSON object with the stage's field values"),
     file: Optional[UploadFile] = File(None, description="Document for the source stage"),
+    stepwise: bool = Form(False, description="With auto_run at source: run only the source; "
+                                             "then call auto_step once per stage"),
 ):
     """
     Drive the RAG pipeline one stage at a time (multipart form, so it can carry a file).
@@ -33,7 +35,10 @@ def rag_flow_endpoint(
     - `start`: new session; the response asks for the document (source stage).
     - `submit`: process `step` with `params` (+ `file` for source); returns its
       result and the next stage's form. Re-submitting an earlier stage re-runs it
-      and clears the stages after it.
+      and clears the stages after it. Source with `auto_run` runs every stage up to
+      Retrieval with the recommended values, unless `stepwise` is true.
+    - `auto_step`: run the current stage with its recommended values (one stage of
+      auto-run), so a UI can show each stage running and its time.
     - `goto`: show a finished stage's form again, to change it.
     - `apply_best`: re-run chunking, embedding and the vector store with the best
       settings Evals' compare_settings found.
@@ -54,9 +59,9 @@ def rag_flow_endpoint(
         raise HTTPException(404, exc.args[0]) from exc
     if action == "state":
         return analyzer.describe(session)
-    if action == "apply_best":
+    if action in ("apply_best", "auto_step"):
         try:
-            return analyzer.apply_best(session)
+            return (analyzer.apply_best if action == "apply_best" else analyzer.auto_step)(session)
         except analyzer.FlowError as exc:
             raise HTTPException(400, str(exc)) from exc
     if not step:
@@ -77,6 +82,6 @@ def rag_flow_endpoint(
             if len(content) > MAX_UPLOAD_BYTES:
                 raise analyzer.FlowError("The file is larger than 50 MB.")
             upload = (file.filename, content)
-        return analyzer.submit(session, step, values, upload)
+        return analyzer.submit(session, step, values, upload, chain=not stepwise)
     except analyzer.FlowError as exc:
         raise HTTPException(400, str(exc)) from exc

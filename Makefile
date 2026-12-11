@@ -1,8 +1,10 @@
 VENV := .venv
 PYTHON ?= python3.10
 PY := $(abspath $(VENV))/bin/python
-API_PORT ?= 8000
-UI_PORT ?= 8501
+API_PORT ?= 8100
+UI_PORT ?= 8600
+# The UI finds the API here (overrides API_URL in .env, so the two ports always match).
+export API_URL := http://localhost:$(API_PORT)
 
 .PHONY: help install install-guardrails api ui run cli seed-products test
 
